@@ -1,0 +1,26 @@
+[
+  {
+     "title": "O'zbek tili 10-sinf",
+     "sub": "(2022)",
+     "size": "[8.42 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/09/10-sinf-ozbek-tili-2022.pdf"
+  },
+  {
+     "title": "Воспитание 10 класс",
+     "sub": "(2021)",
+     "size": "[22.57 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d092d0bed181d0bfd0b8d182d0b0d0bdd0b8d0b5-10-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Всемирная история 10 класс",
+     "sub": "(2022)",
+     "size": "[2.3 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d092d181d0b5d0bcd0b8d180d0bdd0b0d18f-d0b8d181d182d0bed180d0b8d18f-10-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "История Узбекистана 10 класс",
+     "sub": "(2022)",
+     "size": "[3.83 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d098d181d182d0bed180d0b8d18f-d0a3d0b7d0b1d0b5d0bad0b8d181d182d0b0d0bdd0b0-10-d0bad0bbd0b0d181d181-2022.pdf"
+  }
+]

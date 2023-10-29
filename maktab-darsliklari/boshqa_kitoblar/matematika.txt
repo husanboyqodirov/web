@@ -1,0 +1,14 @@
+[
+	{
+     "title": "Texnika oliy o'quv yurtlariga abituriyentlar uchun matematikadan topshiriqlar to'plami",
+     "sub": "(2013. M.I.Skanavi)",
+     "size": "[31.2 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/svr5guq5cihjspf/skanavi.pdf?dl=0"
+    },
+    {
+     "title": "Prezident maktabi imtihon savollari",
+     "sub": "(Cambridge Assessment)",
+     "size": "[0.6 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/a2ojbhwape5ecrp/Prezident-maktabi-imtihon-savollari.pdf?dl=0"
+    }
+]

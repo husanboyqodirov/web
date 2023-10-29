@@ -1,0 +1,98 @@
+[
+  {
+     "title": "Английский язык 1 класс",
+     "sub": "(2021)",
+     "size": "[10.21 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ingliz-tili.-1-sinf-2021.pdf"
+  },
+  {
+     "title": "Английский язык тетрадь 1 класс",
+     "sub": "(2021)",
+     "size": "[12.88 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ingliz-tili-mashq-daftari.-1-sinf-2021.pdf"
+  },
+  {
+     "title": "Букварь 1 класс",
+     "sub": "(2021)",
+     "size": "[11.9 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d091d183d0bad0b2d0b0d180d18c-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Букварь книга учителя 1 класс",
+     "sub": "(2021)",
+     "size": "[0.9 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d091d183d0bad0b2d0b0d180d18c-d0bad0bdd0b8d0b3d0b0-d183d187d0b8d182d0b5d0bbd18f-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Естественные науки книга учителя 1 класс",
+     "sub": "(2021)",
+     "size": "[7.93 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d095d181d182d0b5d181d182d0b2d0b5d0bdd0bdd18bd0b5-d0bdd0b0d183d0bad0b8-d0bad0bdd0b8d0b3d0b0-d183d187d0b8d182d0b5d0bbd18f-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Естествознание 1 класс",
+     "sub": "(2021)",
+     "size": "[9.61 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d095d181d182d0b5d181d182d0b2d0bed0b7d0bdd0b0d0bdd0b8d0b5-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Изобразительное искусство 1 класс",
+     "sub": "(2021)",
+     "size": "[7.41 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d098d0b7d0bed0b1d180d0b0d0b7d0b8d182d0b5d0bbd18cd0bdd0bed0b5-d0b8d181d0bad183d181d181d182d0b2d0be-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Математика 1 класс",
+     "sub": "(2021)",
+     "size": "[10.2 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d09cd0b0d182d0b5d0bcd0b0d182d0b8d0bad0b0-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Математика книга учителя 1 класс",
+     "sub": "(2021)",
+     "size": "[13.24 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d09cd0b0d182d0b5d0bcd0b0d182d0b8d0bad0b0-d0bad0bdd0b8d0b3d0b0-d183d187d0b8d182d0b5d0bbd18f-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Музыка 1 класс",
+     "sub": "(2021)",
+     "size": "[3 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d09cd183d0b7d18bd0bad0b0-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Немецкий язык 1 класс",
+     "sub": "(2021)",
+     "size": "[5 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d09dd0b5d0bcd0b5d186d0bad0b8d0b9-d18fd0b7d18bd0ba-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Немецкий язык тетрадь 1 класс",
+     "sub": "(2021)",
+     "size": "[6.45 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/wle1z45iixhgey9/Nemis%20tili%20yozuv%20daftari.%201-sinf%20%282021%2C%20K.Istamova%2C%20A.Madrizayev%29.pdf?dl=0"
+  },
+  {
+     "title": "Русский язык и читательская грамотность 2-часть 1 класс",
+     "sub": "(2021)",
+     "size": "[1.1 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-d0b8-d187d0b8d182d0b0d182d0b5d0bbd18cd181d0bad0b0d18f-d0b3d180d0b0d0bcd0bed182d0bdd0bed181d182d18c-2-d187d0b0d181d182d18c-1-d0bad0bbd0b0d181.pdf"
+  },
+  {
+     "title": "Русский язык и читательская грамотность книга учителя 1 класс",
+     "sub": "(2021)",
+     "size": "[6 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-d0b8-d187d0b8d182d0b0d182d0b5d0bbd18cd181d0bad0b0d18f-d0b3d180d0b0d0bcd0bed182d0bdd0bed181d182d18c-d0bad0bdd0b8d0b3d0b0-d183d187d0b8d182d0b5.pdf"
+  },
+  {
+     "title": "Технология 1 класс",
+     "sub": "(2021)",
+     "size": "[54.23 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a2d0b5d185d0bdd0bed0bbd0bed0b3d0b8d18f-1-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Французский язык 1 класс",
+     "sub": "(2021)",
+     "size": "[6.13 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/05oj1pmq87oj8ae/Fransuz%20tili.%201-sinf%20%282021%2C%20Sh.Nishonboyev%2C%20E.Ukkiyev%29.pdf?dl=0"
+  }
+]

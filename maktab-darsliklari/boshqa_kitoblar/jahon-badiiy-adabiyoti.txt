@@ -1,0 +1,152 @@
+[
+	{
+     "title": "Alkimyogar",
+     "sub": "(Paulo Koelo)",
+     "size": "[0.2 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/96vhttxuon0agtj/Paulo%20Koelo.%20Alkimyogar.pdf?dl=0"
+    },
+    {
+     "title": "Amfibiya odam",
+     "sub": "(Aleksandr Belyaev)",
+     "size": "[14.29 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/g9516qga5dholy5/Amfibiya%20odam.pdf?dl=0"
+    },
+    {
+     "title": "Asrga tatigulik kun",
+     "sub": "(Chingiz Aytmatov)",
+     "size": "[29 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/pj5y16ncp29270g/Chingiz%20Aytmatov.%20Asrga%20tatigulik%20kun.pdf?dl=0"
+    },
+    {
+     "title": "Do'st orttirish va odamlarga ta'sir ko'rsatish to'g'risida",
+     "sub": "(Deyl Karnegi)",
+     "size": "[22 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/vvmgg9qivigxl78/Do%27st%20orttirish%20va%20odamlarga%20ta%27sir%20ko%27rsatish%20to%27g%27risida.pdf?dl=0"
+    },
+    {
+     "title": "Gulliverning sayohatlari",
+     "sub": "(Jonatan Svift)",
+     "size": "[7.14 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/400psdn5j5mq0g0/Gulliverning%20sayohatlari.pdf?dl=0"
+    },
+	{
+     "title": "Imomning maneken qizi",
+     "sub": "(Omina Shenliko'g'li)",
+     "size": "[0.5 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/3xgfcfqxzqt14pg/Imomning%20maneken%20qizi.%20Omina%20Shenliko%27g%27li.pdf?dl=0"
+    },
+    {
+     "title": "Jinoyat va jazo",
+     "sub": "(Fedor Dostoevskiy)",
+     "size": "[24.72 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/2gnfonssh1c6wj6/fedor%20dostoevskiy.%20jinoyat%20va%20jazo.pdf?dl=0"
+    },
+    {
+     "title": "Kichkina shahzoda",
+     "sub": "(Antuan De Sent-Ekzyuperi)",
+     "size": "[1.18 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/bjsb3143fcbns8i/Kichkina%20shahzoda.pdf?dl=0"
+    },
+    {
+     "title": "Marko Poloning sarguzashtlari",
+     "sub": "(Villi Maynk)",
+     "size": "[17.5 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/tcvxv1nkduzt3ga/Marko%20Poloning%20sarguzashtlari.pdf?dl=0"
+    },
+    {
+     "title": "Omad va baxtga sayohat",
+     "sub": "(Jim Ron)",
+     "size": "[4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/g9284uhkdjnwbaa/Omad%20va%20baxtga%20sayohat.pdf?dl=0"
+    },
+	{
+     "title": "Oqkema",
+     "sub": "(Chingiz Aytmatov)",
+     "size": "[0.7 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/gfsl4bhde80xrll/Chingiz%20Aytmatov.%20Oqkema%20%28qissa%29.pdf?dl=0"
+    },
+    {
+     "title": "Qaynona",
+     "sub": "(Ahmad Lutfiy Qozonchi)",
+     "size": "[0.6 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/krovbmbsxo2vxah/Ahmad%20Lutfiy%20Qozonchi.%20Qaynona%20%28roman%29.pdf?dl=0"
+    },
+	{
+     "title": "Qiyomat",
+     "sub": "(Chingiz Aytmatov)",
+     "size": "[1.8 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/opehatc06uppunm/Chingiz%20Aytmatov.%20Qiyomat%20%28roman%29.pdf?dl=0"
+    },
+    {
+     "title": "Robinzon hikoyasi",
+     "sub": "(Daniel Defo)",
+     "size": "[1.14 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/th369qqxxcyahtm/Robinzon%20hikoyasi.pdf?dl=0"
+    },
+    {
+     "title": "Saodat asri qissalari",
+     "sub": "(Ahmad Lutfiy Qozonchi)",
+     "size": "[2 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/8gyx3rx2jd6hls1/Saodat%20asri%20qissalari.pdf?dl=0"
+    },
+    {
+     "title": "Tanlangan asarlar",
+     "sub": "(Anton Chexov)",
+     "size": "[9.47 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/ivzsjxqaklasmgt/Anton%20Chexov.%20Tanlangan%20asarlar.pdf?dl=0"
+    },
+    {
+     "title": "Telba",
+     "sub": "(Fedor Dostoevskiy)",
+     "size": "[26 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/rnzfzj63zw6bj6c/fedor_dostoevskiy_telba.pdf?dl=0"
+    },
+    {
+     "title": "Vijdon azobi",
+     "sub": "(Amina Shanliko'g'li)",
+     "size": "[0.6 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/wzaevajsejpu4ue/Amina%20Shanliko%E2%80%98g%E2%80%98li.%20Vijdon%20azobi.pdf?dl=0"
+    },
+    {
+     "title": "Yosh qizning kundaligi",
+     "sub": "(Xuluyo Kartal)",
+     "size": "[1.1 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/hwn1911zul4yez9/Yosh%20qizning%20kundaligi.pdf?dl=0"
+    },
+    {
+     "title": "Yulduzlar aybdor",
+     "sub": "(Jon Grin)",
+     "size": "[0.8 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2023/07/jon-grin-yulduzlar-aybdor-2.pdf"
+    },
+    {
+     "title": "Zamonamiz qahramoni",
+     "sub": "(M.Y.Lermontov)",
+     "size": "[6.74 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/chv6n44ljhmj8co/Zamonamiz%20qahramoni.pdf?dl=0"
+    },
+	{
+     "title": "O'gay ona",
+     "sub": "(Ahmad Lutfiy Qozonchi)",
+     "size": "[0.4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/n9j3gfjzwwholyb/Ahmad%20Lutfiy%20Qozonchi.%20O%27gay%20ona%20%28roman%29.pdf?dl=0"
+    },
+    {
+     "title": "O'n besh yoshli kapitan",
+     "sub": "(Jyul Vern)",
+     "size": "[13.79 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/ney6dvvbpi7cg0h/O%27n%20besh%20yoshli%20kapitan.pdf?dl=0"
+    },
+    {
+     "title": "G'arbiy frontda o'zgarish yo'q",
+     "sub": "(Erix Mariya Remark)",
+     "size": "[7.77 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/gn71b5nd7r7cwpy/G%E2%80%98arbiy%20frontda%20o%E2%80%98zgarish%20yo%E2%80%98q.pdf?dl=0"
+    },
+    {
+     "title": "Choliqushi",
+     "sub": "(Rashod Nuri Guntekin)",
+     "size": "[0.9 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/pqxy7tk93wso6kh/Choliqushi.pdf?dl=0"
+    }
+]

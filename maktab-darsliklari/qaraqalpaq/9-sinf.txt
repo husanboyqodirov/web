@@ -1,0 +1,104 @@
+[
+  {
+     "title": "Ádebiyat 9-klass",
+     "sub": "(2019)",
+     "size": "[1.58 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/adebiyat-9-klass-2019.pdf"
+  },
+  {
+     "title": "Algebra 9-klass",
+     "sub": "(2019)",
+     "size": "[23.72 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/algebra-9-klass-2019.pdf"
+  },
+  {
+     "title": "Biologiya 9-klass",
+     "sub": "(2019)",
+     "size": "[1.69 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/biologiya-9-klass-2019.pdf"
+  },
+  {
+     "title": "Ekonomikalıq bilim tiykarları 9-klass",
+     "sub": "(2019)",
+     "size": "[1.9 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ekonomikaliq-bilim-tiykarlari-9-klass-2019.pdf"
+  },
+  {
+     "title": "Fizika 9-klass",
+     "sub": "(2019)",
+     "size": "[1.75 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/fizika-9-klass-2019.pdf"
+  },
+  {
+     "title": "Geografiya 9-klass",
+     "sub": "(2019)",
+     "size": "[2 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/geografiya-9-klass-2019.pdf"
+  },
+  {
+     "title": "Geografiya Atlas 9-klass",
+     "sub": "(2017)",
+     "size": "[27.78 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/geografiya-atlas-9-klass-2017.pdf"
+  },
+  {
+     "title": "Geometriya 9-klass",
+     "sub": "(2019)",
+     "size": "[2.46 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/geometriya-9-klass-2019.pdf"
+  },
+  {
+     "title": "Huqıq 9-klass",
+     "sub": "(2019)",
+     "size": "[1.61 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/huqiq-9-klass-2019.pdf"
+  },
+  {
+     "title": "Jáhán tariyxı 9-klass",
+     "sub": "(2019)",
+     "size": "[1.41 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/jahan-tariyxi-9-klass-2019.pdf"
+  },
+  {
+     "title": "O'zbek tili 9-sinf",
+     "sub": "(2019)",
+     "size": "[0.7 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbek-tili-9-klass-2019.pdf"
+  },
+  {
+     "title": "Ózbekistan tariyxı 9-klass",
+     "sub": "(2019)",
+     "size": "[5.31 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbekistan-tariyxi-9-klass-2019.pdf"
+  },
+  {
+     "title": "Qaraqalpaq tili 9-klass",
+     "sub": "(2019)",
+     "size": "[0.8 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/qaraqalpaq-tili-9-klass-2019.pdf"
+  },
+  {
+     "title": "Rus tili 9-klass",
+     "sub": "(2019)",
+     "size": "[1 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/rus-tili-9-klass-2019.pdf"
+  },
+  {
+     "title": "Sızıw 9-klass",
+     "sub": "(2019)",
+     "size": "[2.16 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/siziw-9-klass-2019.pdf"
+  },
+  {
+     "title": "Texnologiya 9-klass",
+     "sub": "(2019)",
+     "size": "[1.83 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/texnologiya-9-klass-2019.pdf"
+  },
+  {
+     "title": "Ximiya 9-klass",
+     "sub": "(2019)",
+     "size": "[1.53 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ximiya-9-klass-2019.pdf"
+  }
+]

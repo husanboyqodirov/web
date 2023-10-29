@@ -1,0 +1,80 @@
+[
+  {
+     "title": "Ana tili hám oqıw sawatlılıǵı 1-bólim. 3-klass",
+     "sub": "(2022)",
+     "size": "[62.85 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ana-tili-ham-oqiw-sawatlilic7b5i-1-bolim.-3-klass-2022.pdf"
+  },
+  {
+     "title": "Ana tili hám oqıw sawatlılıǵı 2-bólim. 3-klass",
+     "sub": "(2022)",
+     "size": "[67.99 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ana-tili-ham-oqiw-sawatlilic7b5i-2-bolim.-3-klass-2022.pdf"
+  },
+  {
+     "title": "Matematika. 3-klass",
+     "sub": "(2022)",
+     "size": "[13.38 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/matematika.-3-klass-2022.pdf"
+  },
+  {
+     "title": "Muzıka. 3-klass",
+     "sub": "(2022)",
+     "size": "[1.98 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/muzika.-3-klass-2022.pdf"
+  },
+  {
+     "title": "O'zbek tili 1-qism. 3-sinf",
+     "sub": "(2023)",
+     "size": "[5.7 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/09/3-sinf-ozbek-tili-1-qism-2023.pdf"
+  },
+  {
+     "title": "O'zbek tili. 3-sinf",
+     "sub": "(2022)",
+     "size": "[117 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili.-3-sinf-2022.pdf"
+  },
+  {
+     "title": "O'zbek tili mashq daftari. 3-sinf",
+     "sub": "(2022)",
+     "size": "[35.2 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/09/3-sinf-ozbek-tili-mashq-daftari-2022.pdf"
+  },
+  {
+     "title": "O'zbek tili metodika. 3-sinf",
+     "sub": "(2022)",
+     "size": "[77 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/09/ozbek-tili-metodika-3-sinf-2022.pdf"
+  },
+  {
+     "title": "Rus tili 3-klass",
+     "sub": "(2022)",
+     "size": "[4.15 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/rus-tili-3-klass-2022.pdf"
+  },
+  {
+     "title": "Súwretlew óneri. 3-klass",
+     "sub": "(2022)",
+     "size": "[7.93 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/suwretlew-oneri.-3-klass-2022.pdf"
+  },
+  {
+     "title": "Tábiyiy pánler. 3-klass",
+     "sub": "(2022)",
+     "size": "[11.5 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/tabiyiy-panler.-3-klass-2022.pdf"
+  },
+  {
+     "title": "Tarbiya. 3-klass",
+     "sub": "(2020)",
+     "size": "[4.72 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/tarbiya.-3-klass-2020.pdf"
+  },
+  {
+     "title": "Texnologiya. 3-klass",
+     "sub": "(2022)",
+     "size": "[2.2 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/texnologiya.-3-klass-2022.pdf"
+  }
+]

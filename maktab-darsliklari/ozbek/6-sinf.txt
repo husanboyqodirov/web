@@ -1,0 +1,146 @@
+[
+    {
+      "title": "Adabiyot. 6-sinf",
+      "sub": "(2022)",
+      "size": "[9.4 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/210yw1qtuii1npf/Adabiyot.%206-sinf%20%282022%2C%20Z.Mirzayeva%2C%20K.Jalilov%29.pdf?dl=0"
+    },
+    {
+      "title": "Adabiyot metodika. 6-sinf",
+      "sub": "(2022)",
+      "size": "[1.75 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/i60ru1dy2dd5pih/Adabiyot%20metodika.%206-sinf%20%282022%29.pdf?dl=0"
+    },
+    {
+      "title": "Botanika. 6-sinf",
+      "sub": "(2017)",
+      "size": "[73.5 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/8gfmo06el62484i/Botanika.%206-sinf%20%282017%2C%20O%27.Pratov%2C%20A.To%27xtayev%29.pdf?dl=0"
+    },
+    {
+      "title": "Fizika. 6-sinf",
+      "sub": "(2017)",
+      "size": "[1.8 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/2f06j2wcvxodtbl/Fizika.%206-sinf%20%282017%2C%20N.Turdiyev%29.pdf?dl=0"
+    },
+    {
+      "title": "Fransuz tili. 6-sinf",
+      "sub": "(2018)",
+      "size": "[20.46 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/0em56risz51zm3g/Fransuz%20tili.%206-sinf%20%282018%2C%20Z.Abdushukurova%2C%20H.Yusupova%29.pdf?dl=0"
+    },
+    {
+      "title": "Geografiya. 6-sinf",
+      "sub": "(2017)",
+      "size": "[1.6 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/y6h5p2ojq9y8v5k/Geografiya.%206-sinf%20%282017%2C%20A.Soatov%2C%20A.Abdulqosimov%29.pdf?dl=0"
+    },
+    {
+      "title": "Grade 6. Student's Book",
+      "sub": "(2021)",
+      "size": "[19.55 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/p5be4xmt9j406fc/GRADE-6-SB.pdf?dl=0"
+    },
+    {
+      "title": "Grade 6. Teacher's Book",
+      "sub": "(2021)",
+      "size": "[24.33 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/z7j4lpbsaoej1pc/GRADE-6-TB.pdf?dl=0"
+    },
+    {
+      "title": "Grade 6. Workbook",
+      "sub": "(2021)",
+      "size": "[7.13 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/skigkfg5gbjui1e/GRADE-6-WB.pdf?dl=0"
+    },
+    {
+      "title": "Informatika. 6-sinf",
+      "sub": "(2023)",
+      "size": "[12 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/sl3zxiflqf3uhhy/Informatika.%206-sinf%20%282021%2C%20Fayziyeva%20M.R.%29.pdf?dl=0"
+    },
+    {
+      "title": "Ingliz tili. 6-sinf",
+      "sub": "(2018)",
+      "size": "[12.52 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/qp9nizs8mwf6xo0/Ingliz%20tili.%206-sinf%20%282018%2C%20S.Xan%2C%20L.Kamalova%29.pdf?dl=0"
+    },
+    {
+      "title": "Ingliz tili mashq daftari. 6-sinf",
+      "sub": "(2018)",
+      "size": "[1.14 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/3fiurym8zqm9b57/Ingliz%20tili%20mashq%20daftari.%206-sinf%20%282018%2C%20S.Xan%2C%20L.Kamalova%29.pdf?dl=0"
+    },
+    {
+      "title": "Matematika. 6-sinf",
+      "sub": "(2022)",
+      "size": "[18.2 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/onpyw4gr6qgjovl/Matematika.%206-sinf%20%282022%2C%20Sh.Ismailov%2C%20D.Aroyev%29.pdf?dl=0"
+    },
+    {
+      "title": "Musiqa. 6-sinf",
+      "sub": "(2017)",
+      "size": "[11.6 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/n1jmin7gaa1m79c/Musiqa.%206-sinf%20%282017%2C%20S.Begmatov%29.pdf?dl=0"
+    },
+    {
+      "title": "Nemis tili. 6-sinf",
+      "sub": "(2018)",
+      "size": "[13.45 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/sw9zxeodxlo997a/Nemis%20tili.%206-sinf%20%282018%2C%20N.Suxanova%2C%20L.Ulyanova%29.pdf?dl=0"
+    },
+    {
+      "title": "Ona tili. 6-sinf",
+      "sub": "(2022)",
+      "size": "[10.6 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/bi1do0a1oozd4ge/Ona%20tili.%206-sinf%20%282022%2C%20I.Azimova%2C%20K.Mavlonova%29.pdf?dl=0"
+    },
+    {
+      "title": "Ona tili metodika. 6-sinf",
+      "sub": "(2022)",
+      "size": "[5.98 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/3p6t3ugvo9rf0zo/Ona%20tili%20metodika.%206-sinf%20%282022%29.pdf?dl=0"
+    },
+    {
+      "title": "Qaraqalpaq tili. 6-klass",
+      "sub": "(2019)",
+      "size": "[10.78 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/lrt82l6pya9apxo/Qaraqalpaq%20tili.%206-klass%20%282019%29.pdf?dl=0"
+    },
+    {
+      "title": "Rus tili. 6-sinf",
+      "sub": "(2022)",
+      "size": "[3.5 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/5uh20bigwwngz2f/Rus%20tili.%206-sinf%20%282022%2C%20B.Dilfuza%29.pdf?dl=0"
+    },
+    {
+      "title": "Tabiiy fanlar. 6-sinf",
+      "sub": "(2022)",
+      "size": "[8.3 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/7ogntn5sskyed2u/Tabiiy%20fanlar.%206-sinf%20%282022%29.pdf?dl=0"
+    },
+    {
+      "title": "Tarbiya. 6-sinf",
+      "sub": "(2020)",
+      "size": "[9.89 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/k7j1b71s74y1wkb/Tarbiya.%206-sinf%20%282020%2C%20%20M.%20Quronov%29.pdf?dl=0"
+    },
+    {
+      "title": "Tarix. 6-sinf",
+      "sub": "(2022)",
+      "size": "[9.9 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/54d066z8tdf8xm8/Tarix.%206-sinf%20%282022%2C%20A.%20Sagdullayev%2C%20V.%20Kostetskiy%29.pdf?dl=0"
+    },
+    {
+      "title": "Tasviriy san'at. 6-sinf",
+      "sub": "(2022)",
+      "size": "[3.2 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/v249oh52aihd7op/Tasviriy%20San%27at.%206-sinf%20%282022%29.pdf?dl=0"
+    },
+    {
+      "title": "Texnologiya. 6-sinf",
+      "sub": "(2017)",
+      "size": "[4.51 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/okvai5lgj8y1kct/Texnologiya.%206-sinf%20%282017%2C%20Sh.Sharipov%2C%20O.Qo%27ysinov%29.pdf?dl=0"
+    }
+]

@@ -1,0 +1,20 @@
+[
+  {
+     "title": "O'zbek tili 11-sinf",
+     "sub": "(2020)",
+     "size": "[0.8 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/ozbek-tili-11-sinf-2020.pdf"
+  },
+  {
+     "title": "Воспитание 11 класс",
+     "sub": "(2021)",
+     "size": "[7.54 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d092d0bed181d0bfd0b8d182d0b0d0bdd0b8d0b5-11-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Русский язык 11 класс",
+     "sub": "(2022)",
+     "size": "[3.87 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-11-d0bad0bbd0b0d181d181-2022.pdf"
+  }
+]

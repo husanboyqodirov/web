@@ -1,0 +1,44 @@
+[
+  {
+     "title": "Ádebiyat 10-klass",
+     "sub": "(2022)",
+     "size": "[5.82 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/adebiyat-10-klass-2022.pdf"
+  },
+  {
+     "title": "Ana tili 10-klass",
+     "sub": "(2022)",
+     "size": "[2.45 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ana-tili-10-klass-2022.pdf"
+  },
+  {
+     "title": "Biologiya 10-klass",
+     "sub": "(2022)",
+     "size": "[5.98 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/biologiya-10-klass-2022.pdf"
+  },
+  {
+     "title": "Fizika 10-klass",
+     "sub": "(2022)",
+     "size": "[11.95 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/fizika-10-klass-2022.pdf"
+  },
+  {
+     "title": "Jáhán tariyxı 10-klass",
+     "sub": "(2022)",
+     "size": "[3.41 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/jahan-tariyxi-10-klass-2022.pdf"
+  },
+  {
+     "title": "O'zbek tili 10-sinf",
+     "sub": "(2022)",
+     "size": "[8.42 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/09/10-sinf-ozbek-tili-2022.pdf"
+  },
+  {
+     "title": "O'zbek tili metodika 10-sinf",
+     "sub": "(2022)",
+     "size": "[18.65 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbek-tili-metodika-10-sinf-2022.pdf"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+     "title": "Ádebiyat. 5-klass",
+     "sub": "(2020)",
+     "size": "[1.22 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/adebiyat.-5-klass-2020.pdf"
+  },
+  {
+     "title": "Biologiya. 5-klass",
+     "sub": "(2020)",
+     "size": "[2.75 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/biologiya.-5-klass-2020.pdf"
+  },
+  {
+     "title": "Geografiya. 5-klass",
+     "sub": "(2020)",
+     "size": "[1.45 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/geografiya.-5-klass-2020.pdf"
+  },
+  {
+     "title": "Muzıka. 5-klass",
+     "sub": "(2020)",
+     "size": "[1.75 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/muzika.-5-klass-2020.pdf"
+  },
+  {
+     "title": "O'zbek tili. 5-sinf",
+     "sub": "(2020)",
+     "size": "[1.22 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili.-4-sinf-2020-1.pdf"
+  },
+  {
+     "title": "Qaraqalpaq tili. 5-klass",
+     "sub": "(2020)",
+     "size": "[1.31 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/qaraqalpaq-tili.-5-klass-2020.pdf"
+  },
+  {
+     "title": "Rus tili. 5-klass",
+     "sub": "(2020)",
+     "size": "[2 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/rus-tili.-5-klass-2020.pdf"
+  }
+]

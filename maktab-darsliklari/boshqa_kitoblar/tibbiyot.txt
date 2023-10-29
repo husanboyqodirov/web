@@ -1,0 +1,56 @@
+[
+  {
+     "title": "Eng yaxshi davo",
+     "sub": "(Abdukarim Usmonxo'jaev. 2006)",
+     "size": "[1.3 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/f3tpie42s23biij/Eng%20yaxshi%20davo.%20%28Abdukarim%20Usmonxo%27jaev.%202006%29.pdf?dl=0"
+  },
+  {
+     "title": "Haqiqiy tibbiyot",
+     "sub": "(Oydin Solih)",
+     "size": "[4.69 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/26x9p0141j7efzh/Haqiqiy%20tibbiyot.pdf?dl=0"
+   },
+  {
+     "title": "Salomatlik kaliti, yoxud ko'zoynaksiz hayot sari",
+     "sub": "(Mirzakarim Norbekov. 2012)",
+     "size": "[7.1 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/nxg0541oorqhm8t/Salomatlik%20kaliti%2C%20yoxud%20ko%27zoynaksiz%20hayot%20sari.%20%28Mirzakarim%20Norbekov.%202012%29.pdf?dl=0"
+  },
+  {
+     "title": "Sharq davolovchilarining sirlari",
+     "sub": "(Viktor Vostokov. 2016)",
+     "size": "[4.7 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/b0q0zxfd308whrh/Sharq%20davolovchilarining%20sirlari.%20%28Viktor%20Vostokov.%202016%29.pdf?dl=0"
+  },
+  {
+     "title": "Sog'lom ko'zlar uchun 35 va yana 6 qoida",
+     "sub": "(Aleksandra Lazuk. 2015)",
+     "size": "[16.4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/ebbf29wjgiuzbmi/Sog%27lom%20ko%27zlar%20uchun%2035%20va%20yana%206%20qoida.%20%28Aleksandra%20Lazuk.%202015%29.pdf?dl=0"
+  },
+  {
+     "title": "Sog'lom umurtqa",
+     "sub": "(Pol Bregg. 2014)",
+     "size": "[5.4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/nqg8whgxwhnlh5h/Sog%27lom%20umurtqa.%20%28Pol%20Bregg.%202014%29.pdf?dl=0"
+  },
+  {
+     "title": "Umurtqa mo'jizasini asrang",
+     "sub": "(Hasan Teshaboev. 2015)",
+     "size": "[1.1 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/aljx01rdpny7rvc/Umurtqa%20mo%27jizasini%20asrang.%20%28Hasan%20Teshaboev.%202015%29.pdf?dl=0"
+  },
+  {
+     "title": "Uzoq umr ko'rish qoidalari",
+     "sub": "(Hasan Teshaboev. 2015)",
+     "size": "[0.8 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/8bcmk4j9aeq8vyq/Uzoq%20umr%20ko%27rish%20qoidalari.%20%28Hasan%20Teshaboev.%202015%29.pdf?dl=0"
+  },
+  {
+     "title": "Yurak",
+     "sub": "(Pol Bregg. 2016)",
+     "size": "[2.2 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/whbfkqsfmb4sqil/Yurak.%20%28Pol%20Bregg.%202016%29.pdf?dl=0"
+  }
+]

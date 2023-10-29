@@ -1,0 +1,68 @@
+[
+  {
+     "title": "Astronomiya va koinot",
+     "sub": "(T.V.Kadash. 2013)",
+     "size": "[4.6 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/astronomiya-va-koinot.-t.v.kadash.-2013.pdf"
+  },
+  {
+     "title": "Dinozavrlar",
+     "sub": "(Risakova Irina. 2013)",
+     "size": "[4.5 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/dinozavrlar.-risakova-irina.-2013.pdf"
+  },
+  {
+     "title": "Geografik kashfiyotlar",
+     "sub": "(T.V.Grigoryeva. 2013)",
+     "size": "[4.6 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/geografik-kashfiyotlar.-t.v.grigoryeva.-2013.pdf"
+  },
+  {
+     "title": "Kashfiyot va ixtirolar",
+     "sub": "(O.Artyomova. 2013)",
+     "size": "[4.6 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/kashfiyot-va-ixtirolar.-o.artyomova.-2013.pdf"
+  },
+  {
+     "title": "Kichkintoy ensiklopediyasi",
+     "sub": "(T.Margarita. 2015)",
+     "size": "[7.8 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/kichkintoy-ensiklopediyasi.-t.margarita.-2015.pdf"
+  },
+  {
+     "title": "Olam haqida bir olam ma'lumot",
+     "sub": "(2015)",
+     "size": "[3.1 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/olam-haqida-bir-olam-malumot.pdf"
+  },
+  {
+     "title": "Qiziqarli bilimlar olamida",
+     "sub": "(To'rayev, Burxonov, Zokirova)",
+     "size": "[4.97 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2023/05/qiziqarli-bilimlar-olamida-1.pdf"
+   },
+  {
+     "title": "Siz bilgan, bilmagan dunyo",
+     "sub": "(Sh.Sariqov. 2007)",
+     "size": "[12.2 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/siz-bilgan-bilmagan-dunyo.-sh.sariqov.-2007.pdf"
+  },
+  {
+     "title": "Yulduzlar, quyosh, oy",
+     "sub": "(Mirali Mirakmalov. 2006)",
+     "size": "[0.6 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/yulduzlar-quyosh-oy.-mirali-mirakmalov.-2006.pdf"
+  },
+  {
+     "title": "Yuridik ensiklopediya 1. Bolalar uchun",
+     "sub": "(Sh.Bahronov, S.Quronov. 2021)",
+     "size": "[26.4 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/yuridik-ensiklopediya-1.-bolalar-uchun-sh.bahronov-s.quronov.-2021.pdf"
+  },
+  {
+     "title": "Yuridik ensiklopediya 2. Yoshlar uchun",
+     "sub": "(Sh.Bahronov, O.Madvaliyev. 2021)",
+     "size": "[34.1 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/yuridik-ensiklopediya-2.-yoshlar-uchun-sh.bahronov-o.madvaliyev.-2021.pdf"
+  }
+]

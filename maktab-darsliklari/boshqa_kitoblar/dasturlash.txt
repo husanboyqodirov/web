@@ -1,0 +1,56 @@
+[
+  {
+     "title": "C++ da dasturlash",
+     "sub": "(Qudrat Abdurahimov)",
+     "size": "[1.1 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/v3x3figkfongccp/C%2B%2B%20da%20dasturlash.%20%28Qudrat%20Abdurahimov%29.pdf?dl=0"
+  },
+  {
+     "title": "Dasturchi bo'lishni xohlaysizmi?",
+     "sub": "(Qudrat Abdurahimov)",
+     "size": "[1.4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/q1x9qetlm8e1fnr/Dasturchi%20bo%27lishni%20xohlaysizmi.%20%28Qudrat%20Abdurahimov%29.pdf?dl=0"
+  },
+  {
+     "title": "Python asoslari",
+     "sub": "(Abbosbek Imragimov)",
+     "size": "[2 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/k6l0awn22hfah4r/Python%20asoslari.pdf?dl=0"
+  },
+  {
+     "title": "Python dasturlash tili",
+     "sub": "(Sh.A.Mengliyev)",
+     "size": "[6.4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/s439wt93d7lbq8t/Python_dasturlash_tili.pdf?dl=0"
+  },
+  {
+     "title": "Computer Glossary",
+     "sub": "(TutorialsPoint)",
+     "size": "[4.27 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/uz0hx0im3lmdc7w/Computer%20Glossary.pdf?dl=0"
+  },
+  {
+     "title": "Glossary of Computer and Internet Terms",
+     "sub": "(National Institute on Aging)",
+     "size": "[1.4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/vljb7e4w5rta9wg/Glossary%20of%20Computer%20and%20Internet%20Terms.pdf?dl=0"
+  },
+  {
+     "title": "Glossary of Computer Terms",
+     "sub": "(Cheyney University of Pennsylvania)",
+     "size": "[0.2 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/eqnht6wcv4fapxk/Glossary%20of%20Computer%20Terms.pdf?dl=0"
+  },
+  {
+     "title": "Pocket Glossary of Computer Terms",
+     "sub": "(National Education Association)",
+     "size": "[3 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/61i7jajbytyfjyf/Pocket%20Glossary%20of%20Computer%20Terms.pdf?dl=0"
+  },
+  {
+     "title": "Social Media Glossary",
+     "sub": "",
+     "size": "[0.08 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/lnsy3zmee282oo7/Social%20Media%20Glossary.pdf?dl=0"
+  }
+]

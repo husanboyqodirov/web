@@ -1,0 +1,74 @@
+[
+  {
+     "title": "Ádebiyat. 7-klass",
+     "sub": "(2022)",
+     "size": "[3.47 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/adebiyat.-7-klass-2022.pdf"
+  },
+  {
+     "title": "Algebra 7-klass",
+     "sub": "(2022)",
+     "size": "[1.76 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/algebra-7-klass-2022.pdf"
+  },
+  {
+     "title": "Ana tili 7-klass",
+     "sub": "(2022)",
+     "size": "[3.72 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ana-tili-7-klass-2022.pdf"
+  },
+  {
+     "title": "Biologiya 7-klass",
+     "sub": "(2022)",
+     "size": "[12.47 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/biologiya-7-klass-2022.pdf"
+  },
+  {
+     "title": "Fizika 7-klass",
+     "sub": "(2022)",
+     "size": "[21.64 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/fizika-7-klass-2022.pdf"
+  },
+  {
+     "title": "Geografiya 7-klass",
+     "sub": "(2022)",
+     "size": "[13.24 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/geografiya-7-klass-2022.pdf"
+  },
+  {
+     "title": "Geometriya 7-klass",
+     "sub": "(2022)",
+     "size": "[8.62 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/geometriya-7-klass-2022.pdf"
+  },
+  {
+     "title": "Jáhán tariyxı. 7-klass",
+     "sub": "(2022)",
+     "size": "[4.34 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/jahan-tariyxi.-7-klass-2022.pdf"
+  },
+  {
+     "title": "O'zbek tili. 7-sinf",
+     "sub": "(2022)",
+     "size": "[2.3 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbek-tili.-7-sinf-2022.pdf"
+  },
+  {
+     "title": "Ózbekstan tariyxı. 7-klass",
+     "sub": "(2022)",
+     "size": "[6.89 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbekstan-tariyxi.-7-klass-2022.pdf"
+  },
+  {
+     "title": "Súwretlew óneri 7-klass",
+     "sub": "(2022)",
+     "size": "[5.19 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/suwretlew-oneri-7-klass-2022.pdf"
+  },
+  {
+     "title": "Ximiya 7-klass",
+     "sub": "(2022)",
+     "size": "[5.31 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ximiya-7-klass-2022.pdf"
+  }
+]

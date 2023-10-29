@@ -1,0 +1,116 @@
+[
+  {
+     "title": "Ádebiyat 11-klass",
+     "sub": "(2018)",
+     "size": "[1 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/adebiyat-11-klass-2018.pdf"
+  },
+  {
+     "title": "Astronomiya 11-klass",
+     "sub": "(2018)",
+     "size": "[1.66 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/astronomiya-11-klass-2018.pdf"
+  },
+  {
+     "title": "Biologiya 11-klass",
+     "sub": "(2018)",
+     "size": "[3.13 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/biologiya-11-klass-2018.pdf"
+  },
+  {
+     "title": "Dúnya dinler táriyxı 11-klass",
+     "sub": "(2018)",
+     "size": "[1.77 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/dunya-dinler-tariyxi-11-klass-2018.pdf"
+  },
+  {
+     "title": "Fizika 11-klass",
+     "sub": "(2018)",
+     "size": "[3 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/fizika-11-klass-2018.pdf"
+  },
+  {
+     "title": "Francuz tili 11-klass",
+     "sub": "(2018)",
+     "size": "[19.51 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/francuz-tili-11-klass-2018.pdf"
+  },
+  {
+     "title": "Informatika 11-klass",
+     "sub": "(2018)",
+     "size": "[44.94 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/informatika-11-klass-2018.pdf"
+  },
+   {
+     "title": "Ingliz tili 11-klass",
+     "sub": "(2018)",
+     "size": "[62.83 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ingliz-tili-11-klass-2018.pdf"
+  },
+  {
+     "title": "Isbilermenlik tiykarları 11-klass",
+     "sub": "(2018)",
+     "size": "[0.9 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/isbilermenlik-tiykarlari-11-klass-2018.pdf"
+  },
+  {
+     "title": "Jáhán tariyxı 11-klass",
+     "sub": "(2018)",
+     "size": "[1.84 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/jahan-tariyxi-11-klass-2018.pdf"
+  },
+  {
+     "title": "Mámleketlik Huqıq tiykarları 11-klass",
+     "sub": "(2018)",
+     "size": "[2.4 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/mamleketlik-huqiq-tiykarlari-11-klass-2018.pdf"
+  },
+  {
+     "title": "Matematika 1-bólim 11-klass",
+     "sub": "(2018)",
+     "size": "[79 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/matematika-1-bolim-11-klass-2018.pdf"
+  },
+  {
+     "title": "Nemis tili 11-klass",
+     "sub": "(2018)",
+     "size": "[8.27 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/nemis-tili-11-klass-2018.pdf"
+  },
+  {
+     "title": "O'zbek tili 11-sinf",
+     "sub": "(2020)",
+     "size": "[0.8 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/ozbek-tili-11-sinf-2020.pdf"
+  },
+  {
+     "title": "Ózbekistan tariyxı 11-klass",
+     "sub": "(2018)",
+     "size": "[1.13 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbekistan-tariyxi-11-klass-2018.pdf"
+  },
+  {
+     "title": "Qaraqalpaq tili 11-klass",
+     "sub": "(2018)",
+     "size": "[0.7 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/qaraqalpaq-tili-11-klass-2018.pdf"
+  },
+  {
+     "title": "Rus tili 11-klass",
+     "sub": "(2018)",
+     "size": "[1.86 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/rus-tili-11-klass-2018.pdf"
+  },
+  {
+     "title": "ShShBT 11-klass",
+     "sub": "(2018)",
+     "size": "[61.41 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/shshbt-11-klass-2018.pdf"
+  },
+  {
+     "title": "Ulıwma Ximiya 11-klass",
+     "sub": "(2018)",
+     "size": "[4.64 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/uliwma-ximiya-11-klass-2018.pdf"
+  }
+]

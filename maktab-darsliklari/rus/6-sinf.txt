@@ -1,0 +1,44 @@
+[
+  {
+     "title": "O'zbek tili metodika. 6-sinf",
+     "sub": "(2022)",
+     "size": "[20.61 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili-metodika.-6-sinf-2022.pdf"
+  },
+  {
+     "title": "O'zbek tili. 6-sinf",
+     "sub": "(2022)",
+     "size": "[11.52 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili.-6-sinf-2022.pdf"
+  },
+  {
+     "title": "Воспитание 6 класс",
+     "sub": "(2020)",
+     "size": "[7.93 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d092d0bed181d0bfd0b8d182d0b0d0bdd0b8d0b5-6-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Изобразительное искусство 6 класс",
+     "sub": "(2020)",
+     "size": "[19.67 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d098d0b7d0bed0b1d180d0b0d0b7d0b8d182d0b5d0bbd18cd0bdd0bed0b5-d0b8d181d0bad183d181d181d182d0b2d0be-6-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Информатика 6 класс",
+     "sub": "(2020)",
+     "size": "[5.68 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d098d0bdd184d0bed180d0bcd0b0d182d0b8d0bad0b0-6-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Математика 6 класс",
+     "sub": "(2022)",
+     "size": "[9 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d09cd0b0d182d0b5d0bcd0b0d182d0b8d0bad0b0-6-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "Технология 6 класс",
+     "sub": "(2020)",
+     "size": "[5 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d0a2d0b5d185d0bdd0bed0bbd0bed0b3d0b8d18f-6-d0bad0bbd0b0d181d181-2020.pdf"
+  }
+]

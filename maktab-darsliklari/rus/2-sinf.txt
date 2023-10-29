@@ -1,0 +1,116 @@
+[
+   {
+     "title": "O'zbek tili 1-qism. 2-sinf",
+     "sub": "(2023)",
+     "size": "[4.97 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/09/2-sinf-ozbek-tili-1-qism-2023.pdf"
+  },
+  {
+     "title": "O'zbek tili mashq daftari. 2-sinf",
+     "sub": "(2021)",
+     "size": "[3.74 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili-mashq-daftari.-2-sinf-2021.pdf"
+  },
+  {
+     "title": "O'zbek tili metodika. 2-sinf",
+     "sub": "(2021)",
+     "size": "[2.5 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/ozbek-tili-metodika-2-sinf-2021.pdf"
+  },
+  {
+     "title": "O'zbek tili. 2-sinf",
+     "sub": "(2021)",
+     "size": "[9.46 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili.-2-sinf-2021.pdf"
+  },
+  {
+     "title": "Естественные науки 2 класс",
+     "sub": "(2021)",
+     "size": "[12.53 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d095d181d182d0b5d181d182d0b2d0b5d0bdd0bdd18bd0b5-d0bdd0b0d183d0bad0b8-2-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Изобразительное искусство тетрадь 2 класс",
+     "sub": "(2021)",
+     "size": "[17.87 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d098d0b7d0bed0b1d180d0b0d0b7d0b8d182d0b5d0bbd18cd0bdd0bed0b5-d0b8d181d0bad183d181d181d182d0b2d0be-d182d0b5d182d180d0b0d0b4d18c-2-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Математика 2 класс",
+     "sub": "(2021)",
+     "size": "[58 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d09cd0b0d182d0b5d0bcd0b0d182d0b8d0bad0b0-2-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Музыка тетрадь 2 класс",
+     "sub": "(2021)",
+     "size": "[0.5 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d09cd183d0b7d18bd0bad0b0-d182d0b5d182d180d0b0d0b4d18c-2-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+      "title": "Немецкий язык 2 класс",
+      "sub": "(2021)",
+      "size": "[10.1 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/g4r06dv76gx47wf/Nemis%20tili.%202-sinf%20%282021%29.pdf?dl=0"
+  },
+  {
+     "title": "Немецкий язык тетрадь 2 класс",
+     "sub": "(2021)",
+     "size": "[1.51 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d09dd0b5d0bcd0b5d186d0bad0b8d0b9-d18fd0b7d18bd0ba-d182d0b5d182d180d0b0d0b4d18c-2-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Русский язык и читательская грамотность 1-часть 2 класс",
+     "sub": "(2021)",
+     "size": "[1.29 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-d0b8-d187d0b8d182d0b0d182d0b5d0bbd18cd181d0bad0b0d18f-d0b3d180d0b0d0bcd0bed182d0bdd0bed181d182d18c-1-d187d0b0d181d182d18c-2-d0bad0bbd0b0d181.pdf"
+  },
+  {
+     "title": "Русский язык и читательская грамотность 2-часть 2 класс",
+     "sub": "(2021)",
+     "size": "[1.32 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-d0b8-d187d0b8d182d0b0d182d0b5d0bbd18cd181d0bad0b0d18f-d0b3d180d0b0d0bcd0bed182d0bdd0bed181d182d18c-2-d187d0b0d181d182d18c-2-d0bad0bbd0b0d181.pdf"
+  },
+  {
+     "title": "Русский язык и читательская грамотность книга учителя 2 класс",
+     "sub": "(2021)",
+     "size": "[0.7 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-d0b8-d187d0b8d182d0b0d182d0b5d0bbd18cd181d0bad0b0d18f-d0b3d180d0b0d0bcd0bed182d0bdd0bed181d182d18c-d0bad0bdd0b8d0b3d0b0-d183d187d0b8d182d0b5-1.pdf"
+  },
+  {
+     "title": "Русский язык и читательская грамотность тетрадь 2 класс",
+     "sub": "(2021)",
+     "size": "[0.9 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-d0b8-d187d0b8d182d0b0d182d0b5d0bbd18cd181d0bad0b0d18f-d0b3d180d0b0d0bcd0bed182d0bdd0bed181d182d18c-d182d0b5d182d180d0b0d0b4d18c-2-d0bad0bbd0.pdf"
+  },
+  {
+     "title": "Русский язык книга учителя 2 класс",
+     "sub": "(2021)",
+     "size": "[0.9 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-d0bad0bdd0b8d0b3d0b0-d183d187d0b8d182d0b5d0bbd18f-2-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Технология 2 класс",
+     "sub": "(2021)",
+     "size": "[4.86 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a2d0b5d185d0bdd0bed0bbd0bed0b3d0b8d18f-2-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Технология тетрадь 2 класс",
+     "sub": "(2021)",
+     "size": "[20 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a2d0b5d185d0bdd0bed0bbd0bed0b3d0b8d18f-d182d0b5d182d180d0b0d0b4d18c-2-d0bad0bbd0b0d181d181-2021.pdf"
+  },
+  {
+     "title": "Французский язык 2 класс 2021",
+     "sub": "(2021)",
+     "size": "[16 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/3o44cg69rrjbrv5/Fransuz%20tili.%202-sinf%20%282021%2C%20E.%20Ukkiyev%2C%20Z.%20Sattarova%29.pdf?dl=0"
+  },
+  {
+     "title": "Французский язык тетрадь 2 класс",
+     "sub": "(2021)",
+     "size": "[1.69 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a4d180d0b0d0bdd186d183d0b7d181d0bad0b8d0b9-d18fd0b7d18bd0ba-d182d0b5d182d180d0b0d0b4d18c-2-d0bad0bbd0b0d181d181-2021.pdf"
+  }
+]

@@ -1,0 +1,68 @@
+[
+{
+     "title": "O'zbek tili 1-qism. 4-sinf",
+     "sub": "(2023)",
+     "size": "[6.33 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/09/4-sinf-ozbek-tili-1-qism-2023.pdf"
+  },
+   {
+     "title": "O'zbek tili. 4-sinf",
+     "sub": "(2020)",
+     "size": "[3.16 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili.-4-sinf-2020.pdf"
+  },
+  {
+     "title": "Воспитание 4 класс",
+     "sub": "(2020)",
+     "size": "[22.17 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d092d0bed181d0bfd0b8d182d0b0d0bdd0b8d0b5-4-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Изобразительное искусство 4 класс",
+     "sub": "(2020)",
+     "size": "[3.92 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d098d0b7d0bed0b1d180d0b0d0b7d0b8d182d0b5d0bbd18cd0bdd0bed0b5-d0b8d181d0bad183d181d181d182d0b2d0be-4-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Книга для чтения 4 класс",
+     "sub": "(2020)",
+     "size": "[3.54 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d09ad0bdd0b8d0b3d0b0-d0b4d0bbd18f-d187d182d0b5d0bdd0b8d18f-4-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Математика 4 класс",
+     "sub": "(2020)",
+     "size": "[12.63 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d09cd0b0d182d0b5d0bcd0b0d182d0b8d0bad0b0-4-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+      "title": "Немецкий язык 4 класс",
+      "sub": "(2020)",
+      "size": "[7 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/5t2tqyeq26jr6cf/Nemis%20tili.%204-sinf%20%282020%2C%20M.Dadaxodjayeva%2C%20K.Istamova%29.pdf?dl=0"
+  },
+  {
+     "title": "Природоведение 4 класс",
+     "sub": "(2020)",
+     "size": "[3.61 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d09fd180d0b8d180d0bed0b4d0bed0b2d0b5d0b4d0b5d0bdd0b8d0b5-4-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Русский язык 4 класс",
+     "sub": "(2020)",
+     "size": "[1.27 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-4-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Технология 4 класс",
+     "sub": "(2020)",
+     "size": "[7 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d0a2d0b5d185d0bdd0bed0bbd0bed0b3d0b8d18f-4-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+      "title": "Французский язык 4 класс",
+      "sub": "(2020)",
+      "size": "[12.82 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/eztju7zkcn22wl0/Fransuz%20tili.%204-sinf%20%282020%2C%20S.Rahmonov%2C%20O.Nosirov%29.pdf?dl=0"
+  }
+]

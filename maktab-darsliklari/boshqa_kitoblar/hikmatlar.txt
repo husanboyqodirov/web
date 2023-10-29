@@ -1,0 +1,128 @@
+[
+	{
+     "title": "Tasvirdagi Hikmatlar 1",
+     "sub": "(Anvar Ahmad)",
+     "size": "[4.1 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-1.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 2",
+     "sub": "(Anvar Ahmad)",
+     "size": "[6.2 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-2.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 3",
+     "sub": "(Anvar Ahmad)",
+     "size": "[6 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-3.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 4",
+     "sub": "(Anvar Ahmad)",
+     "size": "[4.8 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-4.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 5",
+     "sub": "(Anvar Ahmad)",
+     "size": "[4.8 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-5.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 6",
+     "sub": "(Anvar Ahmad)",
+     "size": "[4.9 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-6.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 7",
+     "sub": "(Anvar Ahmad)",
+     "size": "[5.2 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-7.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 8",
+     "sub": "(Anvar Ahmad)",
+     "size": "[5.9 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-8.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 9",
+     "sub": "(Anvar Ahmad)",
+     "size": "[4.7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-9.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 10",
+     "sub": "(Anvar Ahmad)",
+     "size": "[5.3 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-10.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 11",
+     "sub": "(Anvar Ahmad)",
+     "size": "[6.5 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-11.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 12",
+     "sub": "(Anvar Ahmad)",
+     "size": "[5.7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-12.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 13",
+     "sub": "(Anvar Ahmad)",
+     "size": "[5.2 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-13.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 14",
+     "sub": "(Anvar Ahmad)",
+     "size": "[4.7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-14.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 15",
+     "sub": "(Anvar Ahmad)",
+     "size": "[19.8 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-15.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 16",
+     "sub": "(Anvar Ahmad)",
+     "size": "[14.7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-16.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 17",
+     "sub": "(Anvar Ahmad)",
+     "size": "[13.1 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-17.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 18",
+     "sub": "(Anvar Ahmad)",
+     "size": "[11.1 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-18.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 19",
+     "sub": "(Anvar Ahmad)",
+     "size": "[11.3 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-19.pdf"
+  	},
+  	{
+     "title": "Tasvirdagi Hikmatlar 20",
+     "sub": "(Anvar Ahmad)",
+     "size": "[11.3 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/tasvirdagi-hikmatlar-20.pdf"
+  	},
+  	{
+     "title": "Ro'za va ramazon, ikki hayit va zulhijja oyiga oid hikmatlar",
+     "sub": "(Anvar Ahmad)",
+     "size": "[5.8 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/09/ramazon-va-ikki-hayitga-oid-hikmatlar.pdf"
+  	}
+]

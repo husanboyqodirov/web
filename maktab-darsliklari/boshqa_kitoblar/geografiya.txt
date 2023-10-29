@@ -1,0 +1,20 @@
+[
+  {
+     "title": "Geografik kashfiyotlar",
+     "sub": "(T.V.Grigoryeva. 2013)",
+     "size": "[4.6 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/geografik-kashfiyotlar.-t.v.grigoryeva.-2013.pdf"
+  },
+  {
+     "title": "Qiziqarli geografiya",
+     "sub": "(V. Rafiqov. 2010)",
+     "size": "[8.7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/qiziqarli-geografiya.-v.-rafiqov.-2010.pdf"
+  },
+  {
+     "title": "Umumiy Tabiiy Geografiya",
+     "sub": "(2018, 0'.Q.Abdunazarov)",
+     "size": "[7.8 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/smpdv63giecds7r/Umumiy%20Tabiiy%20Geografiya.%202018.pdf?dl=0"
+  }
+]

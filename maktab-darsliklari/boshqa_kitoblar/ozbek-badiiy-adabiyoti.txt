@@ -1,0 +1,200 @@
+[
+    {
+     "title": "Aljabrning tug‘ilishi",
+     "sub": "(Mirkarim Osim)",
+     "size": "[0.1 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/449a3ctv3vzbvjf/Aljabrning%20tug%E2%80%98ilishi.pdf?dl=0"
+    },
+    {
+     "title": "Boburnoma (tabdil) 2008",
+     "sub": "(Zahiriddin Muhammad Bobur)",
+     "size": "[11.3 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/ua8pzu3xhfegg8b/Zahiriddin%20Muhammad%20Bobur.%20Boburnoma%20%28tabdil%29%202008.pdf?dl=0"
+    },
+    {
+     "title": "Bolalik",
+     "sub": "(Oybek)",
+     "size": "[9.5 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/4szsz93o8c9e2ny/Oybek%20Bolalik.pdf?dl=0"
+    },
+    {
+     "title": "Bonu",
+     "sub": "(Iqbol Mirzo)",
+     "size": "[3.61 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/g0m1pc45pbd35xj/Iqbol%20Mirzo.%20Bonu.pdf?dl=0"
+    },
+    {
+     "title": "Dunyoning ishlari",
+     "sub": "(O'tkir Hoshimov)",
+     "size": "[1.65 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/1oeel2gyy8ebkz5/O%E2%80%98tkir%20Hoshimov.%20Dunyoning%20ishlari.pdf?dl=0"
+    },
+    {
+     "title": "Fozil odamlar shahri",
+     "sub": "(Abu Nasr Forobiy)",
+     "size": "[1.33 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/t1i76xptwf041ag/Fozil%20odamlar%20shahri.pdf?dl=0"
+    },
+    {
+     "title": "Halqa",
+     "sub": "(Akrom Malik)",
+     "size": "[1.95 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/nisnqqrjbclwwxr/Akrom%20Malik.%20Halqa.pdf?dl=0"
+    },
+    {
+     "title": "Hikoyalar",
+     "sub": "(Shukur Xolmirzayev)",
+     "size": "[5.81 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/58jg8c0owbzco93/Shukur%20Xolmirzayev.%20Hikoyalar.pdf?dl=0"
+    },
+    {
+     "title": "Husni xulq",
+     "sub": "(Tohir Malik)",
+     "size": "[2.41 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/gjk74c17hx5wlne/Tohir%20Malik.%20Husni%20xulq.PDF?dl=0"
+    },
+	{
+     "title": "Ikki eshik orasi",
+     "sub": "(O'tkir Hoshimov)",
+     "size": "[2.9 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/ypyjrj1v9a7jc5d/Ikki%20eshik%20orasi.%20O%27tkir%20Hoshimov.pdf?dl=0"
+    },
+    {
+     "title": "Jannatga yo'l",
+     "sub": "(Abdulla Oripov)",
+     "size": "[1.33 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/bu0uy98reao9zeo/Abdulla%20Oripov.%20Jannatga%20yo%27l.pdf?dl=0"
+    },
+    {
+     "title": "Jimjitlik",
+     "sub": "(Said Ahmad)",
+     "size": "[11.48 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/ovd0lvppfr11p56/Jimjitlik.pdf?dl=0"
+    },
+    {
+     "title": "Katta qirg'inning kelib chiqishi",
+     "sub": "(Bahrom Irzaev)",
+     "size": "[2.47 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/olj4f16skbn9mdt/Katta%20qirg%27inning%20kelib%20chiqishi.pdf?dl=0"
+    },
+    {
+     "title": "Kecha va kunduz",
+     "sub": "(Cho'lpon)",
+     "size": "[22.56 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/6ht9iluvo6njuh3/Cho%27lpon.%20Kecha%20va%20kunduz.pdf?dl=0"
+    },
+    {
+     "title": "Kremlda o'tgan yillarim",
+     "sub": "(Nuritdin Muhitdinov)",
+     "size": "[14 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/l14jycbzjsbdpj9/Kremlda%20o%E2%80%98tgan%20yillarim.pdf?dl=0"
+    },
+    {
+     "title": "Ko'hna dunyo",
+     "sub": "(Odil Yoqubov)",
+     "size": "[11.83 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/nyfdxlh6244nawm/Ko%27hna%20dunyo.pdf?dl=0"
+    },
+    {
+     "title": "Mehrobdan chayon",
+     "sub": "(Abdulla Qodiriy)",
+     "size": "[21.4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/5avo10sgqtuux11/Mehrobdan%20chayon.%20Abdulla%20Qodiriy.pdf?dl=0"
+    },
+    {
+     "title": "Mungli ko'zlar",
+     "sub": "(Xudoyberdi To'xtaboyev)",
+     "size": "[11 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/1vv029vwn3vnx9i/Mungli%20ko%27zlar.pdf?dl=0"
+    },
+    {
+     "title": "Otamdan qolgan dalalar",
+     "sub": "(Tog'ay Murod)",
+     "size": "[1.23 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/nd5uw3pwfirfqxu/Otamdan%20qolgan%20dalalar.pdf?dl=0"
+    },
+    {
+     "title": "Qazo bo'lgan namoz",
+     "sub": "(Xurshid Do'stmuhammad)",
+     "size": "[0.2 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/1u7eiqy7op64ih7/Xurshid%20Do%27stmuhammad.%20Qazo%20bo%27lgan%20namoz.pdf?dl=0"
+    },
+    {
+     "title": "Sarob",
+     "sub": "(Abdulla Qahhor)",
+     "size": "[18.55 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/7y2385lsul7k800/Abdulla%20Qahhor.%20Sarob.pdf?dl=0"
+    },
+    {
+     "title": "Sinchalak",
+     "sub": "(Abdulla Qahhor)",
+     "size": "[11.89 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/lcb1camogl60xdx/Abdulla%20Qahhor.%20Sinchalak.pdf?dl=0"
+    },
+    {
+     "title": "Sudxo'rning o'limi",
+     "sub": "(Sadriddin Ayniy)",
+     "size": "[0.8 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/pfd3p2yfglh7mvv/Sudxo%27rning%20o%E2%80%98limi.pdf?dl=0"
+    },
+	{
+     "title": "Tarixi Muhammadiy",
+     "sub": "(Alixonto'ra Sog'uniy)",
+     "size": "[1.4 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/9wwurndw49jkexh/Alixonto%27ra%20Sog%27uniy.%20Tarixi%20Muhammadiy.pdf?dl=0"
+    },
+    {
+     "title": "Turkiston qayg'usi",
+     "sub": "(Alixonto'ra Sog'uniy)",
+     "size": "[1.6 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/gbb8ovm3i0fecn6/Alixonto%27ra%20Sog%27uniy.%20Turkiston%20qayg%27usi.pdf?dl=0"
+    },
+    {
+     "title": "Tushda kechgan umrlar",
+     "sub": "(O'tkir Hoshimov)",
+     "size": "[1.39 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/7ujku8shgpzl457/Tushda%20kechgan%20umrlar.pdf?dl=0"
+    },
+    {
+     "title": "Ufq (trilogiya)",
+     "sub": "(Said Ahmad)",
+     "size": "[13.95 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/4zg3earpraufqnr/Said-Ahmad.-Ufq-trilogiya.pdf?dl=0"
+    },
+    {
+     "title": "Urush odamlari",
+     "sub": "(Nazar Eshonqul)",
+     "size": "[4.27 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/syxlfs701dqcyhg/Urush%20odamlari.pdf?dl=0"
+    },
+	{
+     "title": "O'tkan kunlar",
+     "sub": "(Abdulla Qodiriy)",
+     "size": "[30.1 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/jz67yfiohulmlgx/O%27tkan%20kunlar.%20Abdulla%20Qodiriy.pdf?dl=0"
+    },
+	{
+     "title": "Yulduzlar mangu yonadi",
+     "sub": "(Tog'ay Murod)",
+     "size": "[0.5 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/bhko2a1wu4c8ov4/Yulduzlar%20mangu%20yonadi.%20%28Tog%27ay%20Murod%29.pdf?dl=0"
+    },
+	{
+     "title": "Yulduzli tunlar",
+     "sub": "(Pirimqul Qodirov)",
+     "size": "[1.1 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/6axx8fencia77dy/Yulduzli%20tunlar.%20%28Pirimqul%20Qodirov%29.pdf?dl=0"
+    },
+	{
+     "title": "Zulmat ichra nur",
+     "sub": "(Mirkarim Osim)",
+     "size": "[5.9 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/c3mr7cvqpucsbws/Zulmat%20ichra%20nur.%20Mirkarim%20Osim.pdf?dl=0"
+    },
+    {
+     "title": "Shum bola",
+     "sub": "(G'afur G'ulom)",
+     "size": "[6.94 MB]",
+     "url": "https://dl.dropboxusercontent.com/s/9naje9ospithxi3/Shum%20bola.pdf?dl=0"
+    }
+]

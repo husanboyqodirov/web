@@ -1,0 +1,26 @@
+[
+  {
+     "title": "O'zbek tili 9-sinf",
+     "sub": "(2019)",
+     "size": "[0.7 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbek-tili-9-klass-2019.pdf"
+  },
+  {
+     "title": "Алгебра 9 класс",
+     "sub": "(2019)",
+     "size": "[31.71 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d090d0bbd0b3d0b5d0b1d180d0b0-9-d0bad0bbd0b0d181d181-2019.pdf"
+  },
+  {
+     "title": "Воспитание 9 класс",
+     "sub": "(2020)",
+     "size": "[8.77 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d092d0bed181d0bfd0b8d182d0b0d0bdd0b8d0b5-9-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Информатика 9 класс",
+     "sub": "(2020)",
+     "size": "[1.72 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d098d0bdd184d0bed180d0bcd0b0d182d0b8d0bad0b0-9-d0bad0bbd0b0d181d181-2020.pdf"
+  }
+]

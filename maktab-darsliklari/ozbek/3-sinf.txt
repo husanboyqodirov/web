@@ -1,0 +1,164 @@
+[
+    {
+      "title": "Fransuz tili daftari. 3-sinf",
+      "sub": "(2022)",
+      "size": "[7.36 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/fransuz-tili-daftar.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Fransuz tili. 3-sinf",
+      "sub": "(2020)",
+      "size": "[32 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/fransuz-tili.-3-sinf-2020.pdf"
+    },
+    {
+      "title": "Grade 3. Student's Book",
+      "sub": "(2021)",
+      "size": "[19.51 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/grade-3-sb.pdf"
+    },
+    {
+      "title": "Grade 3. Teacher's Book",
+      "sub": "(2021)",
+      "size": "[27.98 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/grade-3-tb.pdf"
+    },
+    {
+      "title": "Grade 3. Workbook",
+      "sub": "(2021)",
+      "size": "[3 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/grade-3-wb.pdf"
+    },
+    {
+      "title": "Ingliz tili. 3-sinf",
+      "sub": "(2017)",
+      "size": "[5.91 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/ingliz-tili.-3-sinf-2017.pdf"
+    },
+    {
+      "title": "Ingliz tili daftar. 3-sinf",
+      "sub": "(2020)",
+      "size": "[9.69 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/ingliz-tili-daftar.-3-sinf-2020.pdf"
+    },
+    {
+    "title": "Matematika 1-qism. 3-sinf",
+    "sub": "(2023)",
+    "size": "[21.81 MB]",
+    "url": "https://knpljbqe.files.wordpress.com/2023/09/matematika-1-qism-3-sinf-2023.pdf"
+    },
+    {
+      "title": "Matematika. 3-sinf",
+      "sub": "(2022)",
+      "size": "[26.7 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/matematika.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Matematika daftar. 3-sinf",
+      "sub": "(2022)",
+      "size": "[0.9 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/matematika-daftar.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Matematika USAID. 3-sinf",
+      "sub": "(2022)",
+      "size": "[52.9 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/matematika-usaid.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Matematika metodika USAID. 3-sinf",
+      "sub": "(2022)",
+      "size": "[56.9 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/matematika-metodika-usaid.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Musiqa. 3-sinf",
+      "sub": "(2022)",
+      "size": "[8.71 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/musiqa.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Nemis tili daftar. 3-sinf",
+      "sub": "(2020)",
+      "size": "[1.8 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/nemis-tili-daftari.-3-sinf-2020.pdf"
+    },
+    {
+      "title": "Nemis tili. 3-sinf",
+      "sub": "(2020)",
+      "size": "[7.11 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/nemis-tili.-3-sinf-2020.pdf"
+    },
+    {
+      "title": "Ona tili va o'qish savodxonligi 1-qism. 3-sinf",
+      "sub": "(2022)",
+      "size": "[27.27 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-1-qism.-3-sinf-2022.pdf"
+    },
+	{
+      "title": "Ona tili va o'qish savodxonligi 2-qism. 3-sinf",
+      "sub": "(2022)",
+      "size": "[70.1 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-2-qism.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Ona tili va o'qish savodxonligi metodika. 3-sinf",
+      "sub": "(2022)",
+      "size": "[9.35 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-metodika.-3-sinf-2022.pdf"
+    },
+    {
+    "title": "Ona tili va o'qish savodxonligi USAID. 3-sinf",
+    "sub": "(2022)",
+    "size": "[120 MB]",
+    "url": "https://knpljbqe.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-usaid.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Ona tili va o'qish savodxonligi metodika USAID. 3-sinf",
+      "sub": "(2022)",
+      "size": "[117.7 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-metodika-usaid.-3-sinf.pdf"
+    },
+    {
+      "title": "Rus tili. 3-sinf",
+      "sub": "(2022)",
+      "size": "[4.15 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/rus-tili.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Tabiiy fanlar. 3-sinf",
+      "sub": "(2022)",
+      "size": "[15.7 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/tabiiy-fanlar.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Tabiiy fanlar daftar. 3-sinf",
+      "sub": "(2022)",
+      "size": "[11.4 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/tabiiy-fanlar-daftar.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Tarbiya. 3-sinf",
+      "sub": "(2020)",
+      "size": "[4.05 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/tarbiya.-3-sinf-2020.pdf"
+    },
+    {
+      "title": "Tasviriy san'at. 3-sinf",
+      "sub": "(2022)",
+      "size": "[14.8 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/tasviriy-sanat.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Texnologiya. 3-sinf",
+      "sub": "(2022)",
+      "size": "[4.2 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/texnologiya.-3-sinf-2022.pdf"
+    },
+    {
+      "title": "Texnologiya mashq daftari. 3-sinf",
+      "sub": "(2022)",
+      "size": "[29 MB]",
+      "url": "https://knpljbqe.files.wordpress.com/2023/09/texnologiya-mashq-daftari.-3-sinf-2022.pdf"
+    }
+]

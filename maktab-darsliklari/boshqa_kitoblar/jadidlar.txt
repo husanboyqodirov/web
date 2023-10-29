@@ -1,0 +1,38 @@
+[
+  {
+     "title": "Abdulhamid Cho'lpon",
+     "sub": "(Dilmurod Quronov. 2022)",
+     "size": "[7.7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/abdulhamid-cholpon.-dilmurod-quronov.-2022.pdf"
+  },
+  {
+     "title": "Abdulla Avloniy",
+     "sub": "(Olim Oltinbek. 2022)",
+     "size": "[7.1 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/abdulla-avloniy.-olim-oltinbek.-2022.pdf"
+  },
+  {
+     "title": "Abdulla Qodiriy",
+     "sub": "(Bahodir Karimov. 2022)",
+     "size": "[7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/abdulla-qodiriy.-bahodir-karimov.-2022.pdf"
+  },
+  {
+     "title": "Abdurauf Fitrat",
+     "sub": "(Hamidulla Boltaboyev. 2022)",
+     "size": "[6.7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/abdurauf-fitrat.-hamidulla-boltaboyev.-2022.pdf"
+  },
+  {
+     "title": "G'ulom Zafariy",
+     "sub": "(Olim Usmonov. 2022)",
+     "size": "[8.1 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/gulom-zafariy.-olim-usmonov.-2022.pdf"
+  },
+  {
+     "title": "Is'hoqxon To'ra",
+     "sub": "(Ulug'bek Dolimov. 2022)",
+     "size": "[8.7 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/ishoqxon-tora.-ulugbek-dolimov.-2022.pdf"
+  }
+]

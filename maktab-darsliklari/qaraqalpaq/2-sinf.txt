@@ -1,0 +1,116 @@
+[
+  {
+     "title": "Ana tili hám oqıw sawatlılıǵı 1-bólim. 2-klass",
+     "sub": "(2021)",
+     "size": "[2.11 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ana-tili-ham-oqiw-sawatlilic7b5i-1-bolim.-2-klass-2021.pdf"
+  },
+  {
+     "title": "Ana tili hám oqıw sawatlılıǵı 2-bólim. 2-klass",
+     "sub": "(2021)",
+     "size": "[1.5 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ana-tili-ham-oqiw-sawatlilic7b5i-2-bolim.-2-klass-2021.pdf"
+  },
+  {
+     "title": "Ana tili hám oqıw sawatlılıǵı metodika. 2-klass",
+     "sub": "(2021)",
+     "size": "[0.5 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ana-tili-ham-oqiw-sawatlilic7b5i-metodika.-2-klass-2021.pdf"
+  },
+  {
+      "title": "Fransuz tili. 2-sinf",
+      "sub": "(2021)",
+      "size": "[16 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/3o44cg69rrjbrv5/Fransuz%20tili.%202-sinf%20%282021%2C%20E.%20Ukkiyev%2C%20Z.%20Sattarova%29.pdf?dl=0"
+   },
+  {
+     "title": "Matematika. 2-klass",
+     "sub": "(2021)",
+     "size": "[57.85 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/matematika.-2-klass-2021.pdf"
+  },
+  {
+     "title": "Muzıka shınıǵıw dápteri 2-klass",
+     "sub": "(2021)",
+     "size": "[0.5 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/muzika-shinic7b5iw-dapteri-2-klass-2021.pdf"
+  },
+  {
+     "title": "Muzıka. 2-klass",
+     "sub": "(2021)",
+     "size": "[2.77 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/muzika.-2-klass-2021.pdf"
+  },
+  {
+      "title": "Nemis tili. 2-sinf",
+      "sub": "(2021)",
+      "size": "[10.1 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/g4r06dv76gx47wf/Nemis%20tili.%202-sinf%20%282021%29.pdf?dl=0"
+   },
+  {
+     "title": "O'zbek tili 1-qism. 2-sinf",
+     "sub": "(2023)",
+     "size": "[4.97 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/09/2-sinf-ozbek-tili-1-qism-2023.pdf"
+  },
+  {
+     "title": "O'zbek tili mashq daftari. 2-sinf",
+     "sub": "(2021)",
+     "size": "[3.74 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili-mashq-daftari.-2-sinf-2021.pdf"
+  },
+  {
+     "title": "O'zbek tili metodika. 2-sinf",
+     "sub": "(2021)",
+     "size": "[2.5 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/ozbek-tili-metodika-2-sinf-2021.pdf"
+  },
+  {
+     "title": "O'zbek tili. 2-sinf",
+     "sub": "(2021)",
+     "size": "[9.46 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili.-2-sinf-2021.pdf"
+  },
+  {
+     "title": "Rus tili mashq daftar. 2-klass",
+     "sub": "(2021)",
+     "size": "[1.88 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/rus-tili-mashq-daftar.-2-klass-2021.pdf"
+  },
+  {
+     "title": "Rus tili. 2-klass",
+     "sub": "(2021)",
+     "size": "[13.42 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/rus-tili.-2-klass-2021.pdf"
+  },
+  {
+     "title": "Súwretlew óneri. 2-klass",
+     "sub": "(2021)",
+     "size": "[16.25 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/suwretlew-oneri.-2-klass-2021.pdf"
+  },
+  {
+     "title": "Tábiyiy pánler. 2-klass",
+     "sub": "(2021)",
+     "size": "[18.75 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/tabiyiy-panler.-2-klass-2021.pdf"
+  },
+  {
+     "title": "Tarbiya. 2-klass",
+     "sub": "(2020)",
+     "size": "[4.79 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/tarbiya.-2-klass-2020.pdf"
+  },
+  {
+     "title": "Texnologiya shınıǵıw dápteri. 1-klass",
+     "sub": "(2021)",
+     "size": "[20 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/texnologiya-shinic7b5iw-dapteri.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Texnologiya. 2-klass",
+     "sub": "(2021)",
+     "size": "[4.81 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/texnologiya.-2-klass-2021.pdf"
+  }
+]

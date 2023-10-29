@@ -1,0 +1,182 @@
+[
+    {
+      "title": "Adabiyot. 11-sinf. 1-qism",
+      "sub": "(2018)",
+      "size": "[4.52 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/80fffz0g56mdwy4/Adabiyot.%2011-sinf.%201-qism%20%282018%2C%20B.To%27xliyev%2C%20B.Karimov%29.pdf?dl=0"
+    },
+    {
+      "title": "Adabiyot. 11-sinf. 2-qism",
+      "sub": "(2018)",
+      "size": "[3.34 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/0ti4x2qbgreo5ld/Adabiyot.%2011-sinf.%202-qism%20%282018%2C%20B.To%27xliyev%2C%20B.Karimov%29.pdf?dl=0"
+    },
+    {
+      "title": "Astronomiya. 11-sinf",
+      "sub": "(2018)",
+      "size": "[11.8 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/rm72j3h4sykeb73/Astronomiya.%2011-sinf%20%282018%2C%20M.Mamadazimov%29.pdf?dl=0"
+    },
+    {
+      "title": "Biologiya. 11-sinf",
+      "sub": "(2018)",
+      "size": "[4.77 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/jy7c7vmd9uewnlo/Biologiya.%2011-sinf%20%282018%2C%20A.G%27afurov%2C%20A.Abdukarimov%29.pdf?dl=0"
+    },
+    {
+      "title": "Chaqiruvga qadar boshlangich tayyorgarlik. 11-sinf",
+      "sub": "(2018)",
+      "size": "[11.2 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/uifflvh3z0jahpt/Chaqiruvga%20qadar%20boshlangich%20tayyorgarlik.%2011-sinf%20%282018%2C%20Sh.Ubaydullayev%2C%20B.Gafurov%29.pdf?dl=0"
+    },
+    {
+      "title": "Davlat va huquq asoslari. 11-sinf",
+      "sub": "(2018)",
+      "size": "[2.12 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/xnn4ln2shgjrt9g/Davlat%20va%20huquq%20asoslari.%2011-sinf%20%282018%2C%20N.Ismatova%2C%20O.Karimova%29.pdf?dl=0"
+    },
+    {
+      "title": "Dunyo dinlari tarixi. 11-sinf",
+      "sub": "(2018)",
+      "size": "[1.6 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/msn7ltdmp0ia9v8/Dunyo%20dinlari%20tarixi.%2011-sinf%20%282018.%20Z.Islomov%2C%20D.Rahimjonov%29.pdf?dl=0"
+    },
+    {
+      "title": "Fizika. 11-sinf",
+      "sub": "(2018)",
+      "size": "[4.16 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/1xzsmiudahcc1f2/Fizika.%2011-sinf%20%282018%2C%20N.Turdiyev%2C%20K.Tursunmetov%29.pdf?dl=0"
+    },
+    {
+      "title": "Fransuz tili. 11-sinf",
+      "sub": "(2018)",
+      "size": "[14.7 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/zs5ibfp4kslfkxh/Fransuz%20tili.%2011-sinf%20%282018%2C%20M.Jurayeva%2C%20Z.Abdushukurova%29.pdf?dl=0"
+    },
+    {
+      "title": "Grade 11. Student's Book",
+      "sub": "(2021)",
+      "size": "[8.41 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/sx08wfvwvrkazxy/GRADE-11-SB.pdf?dl=0"
+    },
+    {
+      "title": "Grade 11. Teacher's Book",
+      "sub": "(2021)",
+      "size": "[10.5 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/725qtincdbx6r1q/GRADE-11-TB.pdf?dl=0"
+    },
+    {
+      "title": "Grade 11. Workbook",
+      "sub": "(2021)",
+      "size": "[3.4 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/gx2xgkkttz8qnzb/GRADE-11-WB.pdf?dl=0"
+    },
+    {
+      "title": "Informatika. 11-sinf",
+      "sub": "(2022)",
+      "size": "[4.4 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/35ltad47irpu2ze/Informatika.%2011-sinf%20%282021%29.pdf?dl=0"
+    },
+    {
+      "title": "Ingliz tili. 11-sinf",
+      "sub": "(2018)",
+      "size": "[5.94 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/ur5a8o902r7ydrh/Ingliz%20tili.%2011-sinf%20%282018%2C%20F.Rashidova%2C%20N.Tillayeva%29.pdf?dl=0"
+    },
+    {
+      "title": "Ingliz tili javoblar kitobi. 11-sinf",
+      "sub": "(2018)",
+      "size": "[0.5 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/9g2xe6es6fyi9gg/Ingliz%20tili%20javoblar%20kitobi.%2011-sinf%20%282018%2C%20F.Rashidova%2C%20N.Tillayeva%29.pdf?dl=0"
+    },
+    {
+      "title": "Jahon tarixi. 11-sinf",
+      "sub": "(2018)",
+      "size": "[3.37 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/o1e287hrvhnogu9/Jahon%20tarixi.%2011-sinf%20%282018%2C%20Sh.Ergashev%2C%20B.Xodjayev%29.pdf?dl=0"
+    },
+    {
+      "title": "Ma'naviyat asoslari. 10-11-sinf",
+      "sub": "(2018)",
+      "size": "[1.53 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/t5lneprpyhskzdn/Ma%27naviyat%20asoslari.%2010-11-sinf%20%282018%2C%20V.Qo%27chqorov%2C%20O.Mahmudov%29.pdf?dl=0"
+    },
+    {
+      "title": "Matematika. 11-sinf. 1-qism",
+      "sub": "(2018)",
+      "size": "[10.4 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/kgs2c2jzkkap47o/Matematika.%2011-sinf.%201-qism%20%282018%2C%20M.Mirzaahmedov%2C%20Sh.Ismailov%29.pdf?dl=0"
+    },
+    {
+      "title": "Matematika. 11-sinf. 2-qism",
+      "sub": "(2018)",
+      "size": "[3.91 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/drkq1fv3t8933op/Matematika.%2011-sinf.%202-qism%20%282018%2C%20M.Mirzaahmedov%2C%20Sh.Ismailov%29.pdf?dl=0"
+    },
+    {
+      "title": "Nemis tili. 11-sinf",
+      "sub": "(2018)",
+      "size": "[14.4 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/8njbrp3rdfhs5db/Nemis%20tili.%2011-sinf%20%282018%2C%20Sh.Imyaminova%2C%20S.Abdullayeva%29.pdf?dl=0"
+    },
+    {
+      "title": "Ona tili. 11-sinf. 2-qism",
+      "sub": "(2020)",
+      "size": "[1.29 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/lz3owbubyu4m5im/Ona%20tili.%2011-sinf.%202-qism%20%282020%2C%20B.Mengliyev%2C%20Sh.%20Toshmirzayeva%29.pdf?dl=0"
+    },
+    {
+      "title": "Ona tili metodika. 11-sinf",
+      "sub": "(2020)",
+      "size": "[1.73 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/umdc9gvpriif5xn/Ona%20tili.%20metodika%2011-sinf.%20%282020%29.pdf?dl=0"
+    },
+    {
+      "title": "Ona tili. 11-sinf",
+      "sub": "(2018)",
+      "size": "[0.9 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/wd6gd8wzl8ehotj/Ona%20tili.%2011-sinf.%201-qism%20%282018%2C%20N.%20Mahmudov%2C%20Y.%20Odilov%29.pdf?dl=0"
+    },
+    {
+      "title": "O'zbekiston tarixi. 11-sinf",
+      "sub": "(2018)",
+      "size": "[2.44 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/jn1dxapy3a2urjt/O%27zbekiston%20tarixi.%2011-sinf%20%282018%2CN.Jo%27rayev%2C%20A.Zamonov%29.pdf?dl=0"
+    },
+    {
+      "title": "Qaraqalpaq tili. 11-klass",
+      "sub": "(2019)",
+      "size": "[9.55 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/m2zxw7myrm7vo7y/Qaraqalpaq%20tili.%2011-klass%20%282019%29.pdf?dl=0"
+    },
+	{
+      "title": "Rus tili. 11-sinf",
+      "sub": "(2022)",
+      "size": "[4.6 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/b1yedcgzk9mm5nf/Rus%20tili.%2011-sinf%20%282022%29.pdf?dl=0"
+    },
+    {
+      "title": "Rus tili. 11-sinf",
+      "sub": "(2018)",
+      "size": "[14.4 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/w19o7fyn3f5h2n8/Rus%20tili.%2011-sinf%20%282018%2C%20S.Islambekova%2C%20Yu.Musurmanova%29.pdf?dl=0"
+    },
+    {
+      "title": "Tadbirkorlik asoslari. 11-sinf",
+      "sub": "(2018)",
+      "size": "[1.66 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/58b5mh4io0eeksv/Tadbirkorlik%20asoslari.%2011-sinf%20%282018%2C%20U.Gafurov%2C%20Q.Sharipov%29.pdf?dl=0"
+    },
+    {
+      "title": "Tarbiya. 11-sinf",
+      "sub": "(2021)",
+      "size": "[11.14 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/d353ewdscrlq2ka/Tarbiya.%2011-sinf%20%282021%2C%20D.%20Kenjayev%2C%20N.%20Ismatova%29.pdf?dl=0"
+    },
+    {
+      "title": "Umumiy kimyo. 11-sinf",
+      "sub": "(2018)",
+      "size": "[5.54 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/myqrn9qtt47f0ff/Umumiy%20kimyo.%2011-sinf%20%282018%2C%20S.Masharipov%2C%20A.Mutalibov%29.pdf?dl=0"
+    }
+]

@@ -1,0 +1,42 @@
+[
+    {
+        "title": "O'zbek badiiy adabiyoti",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/ozbek-badiiy-adabiyoti.txt"
+    },
+    {
+        "title": "Jahon badiiy adabiyoti",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/jahon-badiiy-adabiyoti.txt"
+    },
+    {
+        "title": "Hikmatlar - saodatga yetaklar",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/hikmatlar.txt"
+    },
+    {
+        "title": "Jadidlar",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/jadidlar.txt"
+    },
+	{
+        "title": "Ensiklopediya",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/ensiklopediya.txt"
+    },
+	{
+        "title": "Geografiya",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/geografiya.txt"
+    },
+	{
+        "title": "IT / Dasturlash",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/dasturlash.txt"
+    },
+    {
+        "title": "Matematika",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/matematika.txt"
+    },
+	{
+        "title": "Tibbiyot",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/tibbiyot.txt"
+    },
+    {
+        "title": "Bolalar adabiyoti",
+        "url": "https://softromeda.ueuo.com/darsliklar/boshqa_kitoblar/bolalar-adabiyoti.txt"
+    }
+]

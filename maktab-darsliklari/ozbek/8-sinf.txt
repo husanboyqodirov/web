@@ -1,0 +1,152 @@
+[
+    {
+      "title": "Adabiyot. 8-sinf",
+      "sub": "(2019)",
+      "size": "[39 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/adabiyot.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Algebra. 8-sinf",
+      "sub": "(2019)",
+      "size": "[19.49 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/algebra.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Biologiya. 8-sinf",
+      "sub": "(2019)",
+      "size": "[31.44 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/biologiya.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Chizmachilik. 8-sinf",
+      "sub": "(2019)",
+      "size": "[15 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/chizmachilik.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Fizika. 8-sinf",
+      "sub": "(2019)",
+      "size": "[26.26 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/fizika.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Geografiya. 8-sinf",
+      "sub": "(2019)",
+      "size": "[8.94 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/geografiya.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Geometriya. 8-sinf",
+      "sub": "(2019)",
+      "size": "[3.3 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/geometriya.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Grade 8. Student's Book",
+      "sub": "(2021)",
+      "size": "[9.78 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/grade-8-sb.pdf"
+    },
+    {
+      "title": "Grade 8. Teacher's Book",
+      "sub": "(2021)",
+      "size": "[12.4 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/grade-8-tb.pdf"
+    },
+    {
+      "title": "Grade 8. Workbook",
+      "sub": "(2021)",
+      "size": "[2.34 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/grade-8-wb.pdf"
+    },
+    {
+      "title": "Informatika. 8-sinf",
+      "sub": "(2023)",
+      "size": "[8.93 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/informatika-8-sinf-2023.pdf"
+    },
+    {
+      "title": "Ingliz tili. 8-sinf",
+      "sub": "(2020)",
+      "size": "[4.61 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ingliz-tili.-8-sinf-2020.pdf"
+    },
+    {
+      "title": "Ingliz tili mashq daftari. 8-sinf",
+      "sub": "(2020)",
+      "size": "[1.48 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ingliz-tili-mashq-daftari.-8-sinf-2020.pdf"
+    },
+    {
+      "title": "Iqtisodiy bilim asoslari. 8-sinf",
+      "sub": "(2019)",
+      "size": "[6.5 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/iqtisodiy-bilim-asoslari.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Jahon tarixi. 8-sinf",
+      "sub": "(2019)",
+      "size": "[7 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/jahon-tarixi.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Kimyo. 8-sinf",
+      "sub": "(2019)",
+      "size": "[3.4 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/kimyo.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Nemis tili. 8-sinf",
+      "sub": "(2020)",
+      "size": "[18 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/nemis-tili.-8-sinf-2020.pdf"
+    },
+    {
+      "title": "Ona tili. 8-sinf",
+      "sub": "(2019)",
+      "size": "[1.1 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ona-tili.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Ona tili metodika. 8-sinf",
+      "sub": "(2020)",
+      "size": "[0.96 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ona-tili-metodika.-8-sinf-2020.pdf"
+    },
+    {
+      "title": "O'zbekiston davlati va huquqi asoslari. 8-sinf",
+      "sub": "(2019)",
+      "size": "[8.38 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ozbekiston-davlati-va-huquqi-asoslari.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "O'zbekiston tarixi. 8-sinf",
+      "sub": "(2019)",
+      "size": "[28.44 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ozbekiston-tarixi.-8-sinf-2019.pdf"
+    },
+    {
+      "title": "Qaraqalpaq tili. 8-klass",
+      "sub": "(2019)",
+      "size": "[0.8 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/qaraqalpaq-tili.-8-klass-2019.pdf"
+    },
+    {
+      "title": "Rus tili. 8-sinf",
+      "sub": "(2022)",
+      "size": "[4.6 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/rus-tili.-8-sinf-2022.pdf"
+    },
+    {
+      "title": "Tarbiya. 8-sinf",
+      "sub": "(2020)",
+      "size": "[10.86 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/tarbiya.-8-sinf-2020.pdf"
+    },
+    {
+      "title": "Texnologiya. 8-sinf",
+      "sub": "(2019)",
+      "size": "[7.58 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/texnologiya.-8-sinf-2019.pdf"
+    }
+]

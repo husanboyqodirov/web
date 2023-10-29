@@ -1,0 +1,74 @@
+[
+  {
+     "title": "Álipbe. 1-klass",
+     "sub": "(2021)",
+     "size": "[3.47 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/alipbe.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Ana tili hám oqıw sawatlılıǵı 1-bólim. 1-klass",
+     "sub": "(2021)",
+     "size": "[3.42 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ana-tili-ham-oqiw-sawatlilic7b5i-1-bolim.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Ana tili hám oqıw sawatlılıǵı 2-bólim. 1-klass",
+     "sub": "(2021)",
+     "size": "[2.42 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ana-tili-ham-oqiw-sawatlilic7b5i-2-bolim.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Ingliz tili mashq daftari. 1-sinf",
+     "sub": "(2021)",
+     "size": "[12.88 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ingliz-tili-mashq-daftari.-1-sinf-2021.pdf"
+  },
+  {
+     "title": "Ingliz tili. 1-sinf",
+     "sub": "(2021)",
+     "size": "[10.21 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ingliz-tili.-1-sinf-2021.pdf"
+  },
+  {
+     "title": "Jazıw dápteri. 1-klass",
+     "sub": "(2021)",
+     "size": "[1.66 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/jaziw-dapteri.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Matematika. 1-klass",
+     "sub": "(2021)",
+     "size": "[7.6 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/matematika.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Muzıka. 1-klass",
+     "sub": "(2021)",
+     "size": "[3.82 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/muzika.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Súwretlew óneri. 1-klass",
+     "sub": "(2021)",
+     "size": "[5.78 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/suwretlew-oneri.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Tábiyiy pánler. 1-klass",
+     "sub": "(2021)",
+     "size": "[7.38 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/tabiyiy-panler.-1-klass-2021.pdf"
+  },
+  {
+     "title": "Tarbiya. 1-klass",
+     "sub": "(2020)",
+     "size": "[4.82 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/tarbiya.-1-klass-2020.pdf"
+  },
+  {
+     "title": "Texnologiya. 1-klass",
+     "sub": "(2021)",
+     "size": "[51.35 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/texnologiya.-1-klass-2021.pdf"
+  }
+]

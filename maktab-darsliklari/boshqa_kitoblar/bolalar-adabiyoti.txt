@@ -1,0 +1,44 @@
+[
+  {
+     "title": "Bolalar uchun maqollar",
+     "sub": "(Zarchechak. 2015)",
+     "size": "[0.2 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/bolalar-uchun-maqollar.-zarchechak.-2015.pdf"
+  },
+  {
+     "title": "G'aroyib avtobus (she'rlar, topishmoqlar)",
+     "sub": "(Abdurahmon Akbar. 2012)",
+     "size": "[2.8 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/garoyib-avtobus-sherlar-topishmoqlar.-abdurahmon-akbar.-2012.pdf"
+  },
+  {
+     "title": "Hayvonot olami haqida topishmoqlar",
+     "sub": "",
+     "size": "[0.4 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/hayvonot-olami-haqida-topishmoqlar.pdf"
+  },
+  {
+     "title": "Istiqlolim - istiqbolim, Vatan (she'rlar)",
+     "sub": "(M.Ahmedov. 2017)",
+     "size": "[2.1 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/istiqlolim-istiqbolim-vatan.-sherlar.-m.ahmedov.-2017.pdf"
+  },
+  {
+     "title": "Pishsa bemaza, pishmasa maza (topishmoqlar)",
+     "sub": "",
+     "size": "[0.9 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/pishsa-bemaza-pishmasa-maza-topishmoqlar.pdf"
+  },
+  {
+     "title": "Tez aytishlar, maqollar, topishmoqlar",
+     "sub": "(Abdumurod Tilanov. 2016)",
+     "size": "[5.3 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/tez-aytishlar-maqollar-topishmoqlar.-abdumurod-tilanov.-2016.pdf"
+  },
+  {
+     "title": "Topgan topaloq (topishmoqlar)",
+     "sub": "(Po'lat Mo'min. 2016)",
+     "size": "[0.4 MB]",
+     "url": "https://wyiwhkstelegmailcom.files.wordpress.com/2022/10/topgan-topaloq-topishmoqlar.-polat-momin.-2016.pdf"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+     "title": "Ádebiyat 8-klass",
+     "sub": "(2019)",
+     "size": "[1.62 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/adebiyat-8-klass-2019.pdf"
+  },
+  {
+     "title": "Algebra 8-klass",
+     "sub": "(2019)",
+     "size": "[22.91 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/algebra-8-klass-2019.pdf"
+  },
+  {
+     "title": "Biologiya 8-klass",
+     "sub": "(2019)",
+     "size": "[11 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/biologiya-8-klass-2019.pdf"
+  },
+  {
+     "title": "Fizika 8-klass",
+     "sub": "(2019)",
+     "size": "[25.89 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/fizika-8-klass-2019.pdf"
+  },
+  {
+     "title": "Geografiya 8-klass",
+     "sub": "(2019)",
+     "size": "[2.33 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/geografiya-8-klass-2019.pdf"
+  },
+  {
+     "title": "Geografiya Atlas 8-klass",
+     "sub": "(2016)",
+     "size": "[26 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/geografiya-atlas-8-klass-2016.pdf"
+  },
+  {
+     "title": "Geometriya 8-klass",
+     "sub": "(2019)",
+     "size": "[98.2 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/geometriya-8-klass-2019.pdf"
+  },
+  {
+     "title": "Huquq 9-klass",
+     "sub": "(2019)",
+     "size": "[2 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/huquq-9-klass-2019.pdf"
+  },
+  {
+     "title": "Jáhán tariyxı 8-klass",
+     "sub": "(2019)",
+     "size": "[1.91 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/jahan-tariyxi-8-klass-2019.pdf"
+  },
+  {
+     "title": "O'zbek tili 8-sinf",
+     "sub": "(2019)",
+     "size": "[15.44 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbek-tili-8-klass-2019.pdf"
+  },
+  {
+     "title": "Qaraqalpaq tili 8-klass",
+     "sub": "(2019)",
+     "size": "[0.8 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/qaraqalpaq-tili-8-klass-2019.pdf"
+  },
+  {
+     "title": "Rus tili 8-klass",
+     "sub": "(2019)",
+     "size": "[0.9 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/rus-tili-8-klass-2019.pdf"
+  },
+  {
+     "title": "Texnologiya 8-klass",
+     "sub": "(2019)",
+     "size": "[1.75 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/texnologiya-8-klass-2019.pdf"
+  },
+  {
+     "title": "Ximiya 8-klass",
+     "sub": "(2019)",
+     "size": "[1.79 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ximiya-8-klass-2019.pdf"
+  }
+]

@@ -1,0 +1,164 @@
+[
+    {
+      "title": "Adabiyot. 7-sinf",
+      "sub": "(2022)",
+      "size": "[38.2 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/adabiyot.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Adabiyot metodika. 7-sinf",
+      "sub": "(2022)",
+      "size": "[2 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/adabiyot-metodika.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Algebra. 7-sinf",
+      "sub": "(2022)",
+      "size": "[3.8 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/algebra.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Biologiya. 7-sinf",
+      "sub": "(2022)",
+      "size": "[6 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/biologiya.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Fizika. 7-sinf",
+      "sub": "(2022)",
+      "size": "[52.2 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/fizika.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Fransuz tili. 7-sinf",
+      "sub": "(2019)",
+      "size": "[7.9 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/fransuz-tili.-7-sinf-2019.pdf"
+    },
+    {
+      "title": "Geografiya. 7-sinf",
+      "sub": "(2022)",
+      "size": "[21.7 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/geografiya.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Geometriya. 7-sinf",
+      "sub": "(2022)",
+      "size": "[31.5 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/geometriya.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Grade 7. Student's Book",
+      "sub": "(2021)",
+      "size": "[8.21 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/grade-7-sb.pdf"
+    },
+    {
+      "title": "Grade 7. Teacher's Book",
+      "sub": "(2021)",
+      "size": "[10.93 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/grade-7-tb.pdf"
+    },
+    {
+      "title": "Grade 7. Workbook",
+      "sub": "(2021)",
+      "size": "[2.56 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/grade-7-wb.pdf"
+    },
+    {
+      "title": "Informatika. 7-sinf",
+      "sub": "(2023)",
+      "size": "[6 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/informatika-7-sinf-2023.pdf"
+    },
+    {
+      "title": "Ingliz tili. 7-sinf",
+      "sub": "(2019)",
+      "size": "[13 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ingliz-tili.-7-sinf-2019.pdf"
+    },
+    {
+      "title": "Ingliz tili mashq daftari. 7-sinf",
+      "sub": "(2019)",
+      "size": "[0.8 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ingliz-tili-mashq-daftari.-7-sinf-2019.pdf"
+    },
+    {
+      "title": "Jahon tarixi. 7-sinf",
+      "sub": "(2022)",
+      "size": "[12.5 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/jahon-tarixi.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Kimyo. 7-sinf",
+      "sub": "(2022)",
+      "size": "[10.8 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/kimyo.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Musiqa. 7-sinf",
+      "sub": "(2017)",
+      "size": "[18.2 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/musiqa.-7-sinf-2017.pdf"
+    },
+    {
+      "title": "Nemis tili. 7-sinf",
+      "sub": "(2019)",
+      "size": "[14.13 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/nemis-tili.-7-sinf-2019.pdf"
+    },
+    {
+      "title": "Ona tili. 7-sinf",
+      "sub": "(2022)",
+      "size": "[7.9 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ona-tili.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Ona tili metodika. 7-sinf",
+      "sub": "(2022)",
+      "size": "[4.5 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ona-tili-metodika.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "O'zbekiston tarixi. 7-sinf",
+      "sub": "(2022)",
+      "size": "[11.9 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ozbekiston-tarixi.-7-sinf-2022.pdf"
+    },
+{
+      "title": "O'zbekiston tarixi. 7-sinf",
+      "sub": "(2017)",
+      "size": "[1 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ozbekiston-tarixi.-7-sinf-2017.pdf"
+    },
+    {
+      "title": "Qaraqalpaq tili. 7-klass",
+      "sub": "(2019)",
+      "size": "[10.86 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/qaraqalpaq-tili.-7-klass-2019.pdf"
+    },
+    {
+      "title": "Rus tili. 7-sinf",
+      "sub": "(2022)",
+      "size": "[3.1 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/rus-tili.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Tarbiya. 7-sinf",
+      "sub": "(2020)",
+      "size": "[17.26 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/tarbiya.-7-sinf-2020.pdf"
+    },
+    {
+      "title": "Tasviriy San'at. 7-sinf",
+      "sub": "(2022)",
+      "size": "[7.9 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/tasviriy-sanat.-7-sinf-2022.pdf"
+    },
+    {
+      "title": "Texnologiya. 7-sinf",
+      "sub": "(2022)",
+      "size": "[11 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/texnologiya.-7-sinf-2022.pdf"
+    }
+]

@@ -1,0 +1,74 @@
+[
+  {
+     "title": "O'zbek tili. 7-sinf",
+     "sub": "(2022)",
+     "size": "[2.3 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbek-tili.-7-sinf-2022.pdf"
+  },
+  {
+     "title": "Алгебра 7 класс",
+     "sub": "(2022)",
+     "size": "[4 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d090d0bbd0b3d0b5d0b1d180d0b0-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "Биология 7 класс",
+     "sub": "(2022)",
+     "size": "[19 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d091d0b8d0bed0bbd0bed0b3d0b8d18f-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "Воспитание 7 класс",
+     "sub": "(2020)",
+     "size": "[4.4 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d092d0bed181d0bfd0b8d182d0b0d0bdd0b8d0b5-7-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Всемирная история 7 класс",
+     "sub": "(2022)",
+     "size": "[49.48 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d092d181d0b5d0bcd0b8d180d0bdd0b0d18f-d0b8d181d182d0bed180d0b8d18f-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "География 7 класс",
+     "sub": "(2022)",
+     "size": "[13.39 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d093d0b5d0bed0b3d180d0b0d184d0b8d18f-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "Геометрия 7 класс",
+     "sub": "(2022)",
+     "size": "[29.28 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d093d0b5d0bed0bcd0b5d182d180d0b8d18f-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "Изобразительное искусство 7 класс",
+     "sub": "(2022)",
+     "size": "[6.2 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d098d0b7d0bed0b1d180d0b0d0b7d0b8d182d0b5d0bbd18cd0bdd0bed0b5-d0b8d181d0bad183d181d181d182d0b2d0be-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "История Узбекистана 7 класс",
+     "sub": "(2022)",
+     "size": "[12.88 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d098d181d182d0bed180d0b8d18f-d0a3d0b7d0b1d0b5d0bad0b8d181d182d0b0d0bdd0b0-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "Русский язык 7 класс",
+     "sub": "(2022)",
+     "size": "[72.97 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/04/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "Физика 7 класс",
+     "sub": "(2022)",
+     "size": "[48.44 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d0a4d0b8d0b7d0b8d0bad0b0-7-d0bad0bbd0b0d181d181-2022.pdf"
+  },
+  {
+     "title": "Химия 7 класс",
+     "sub": "(2022)",
+     "size": "[12.68 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d0a5d0b8d0bcd0b8d18f-7-d0bad0bbd0b0d181d181-2022.pdf"
+  }
+]

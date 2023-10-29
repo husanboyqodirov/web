@@ -1,0 +1,134 @@
+[
+    {
+      "title": "Adabiyot. 5-sinf",
+      "sub": "(2020)",
+      "size": "[5.06 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/d8j9gdy6nod1dih/Adabiyot.%205-sinf%20%282020%2C%20S.%20Ahmedov%2C%20B.%20Qosimov%29.pdf?dl=0"
+    },
+    {
+      "title": "Biologiya. 5-sinf ",
+      "sub": "(2020)",
+      "size": "[2.86 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/3deurzc2oq0y7sn/Biologiya.%205-sinf%20%282020%2C%20O%27.Pratov%2C%20A.To%27xtayev%29.pdf?dl=0"
+    },
+    {
+      "title": "Fransuz tili. 5-sinf",
+      "sub": "(2017)",
+      "size": "[73.1 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/wv4lod6j00le8hc/Fransuz%20tili.%205-sinf%20%282017%2C%20A.Nosirov%2C%20Sh.Nishonboyev%29.pdf?dl=0"
+    },
+    {
+      "title": "Geografiya. 5-sinf",
+      "sub": "(2020)",
+      "size": "[3.28 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/xw0ovg3zemihk2s/Geografiya.%205-sinf%20%282020%2C%20P.Gulyamov%2C%20R.Qurbonniyozov%29.pdf?dl=0"
+    },
+    {
+      "title": "Grade 5. Student's Book",
+      "sub": "(2021)",
+      "size": "[19.12 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/gyl228lrcgyje2x/GRADE-5-SB.pdf?dl=0"
+    },
+    {
+      "title": "Grade 5. Teacher's Book",
+      "sub": "(2021)",
+      "size": "[28.59 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/n5u91vxqv6o8r7r/GRADE-5-TB.pdf?dl=0"
+    },
+    {
+      "title": "Grade 5. Workbook",
+      "sub": "(2021)",
+      "size": "[7.32 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/u96ftm9ta4t0a5a/GRADE-5-WB.pdf?dl=0"
+    },
+    {
+      "title": "Informatika. 5-sinf",
+      "sub": "(2023)",
+      "size": "[5.96 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/m2gb51k08fa91ty/Informatika.%205-sinf%20%282020%2C%20D.%20K%D0%B0m%D0%B0ltdinova%29.pdf?dl=0"
+    },
+    {
+      "title": "Ingliz tili. 5-sinf",
+      "sub": "(2017)",
+      "size": "[7.35 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/3dv24lirc1qc0mm/Ingliz%20tili.%205-sinf%20%282017%2C%20S.Xan%2C%20L.Kamalova%29.pdf?dl=0"
+    },
+    {
+      "title": "Ingliz tili mashq daftari. 5-sinf",
+      "sub": "(2017)",
+      "size": "[1.16 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/5fve9pyhyn602q5/Ingliz%20tili%20mashq%20daftari.%205-sinf%20%282017%2C%20S.Xan%2C%20L.Kamalova%29.pdf?dl=0"
+    },
+    {
+      "title": "Matematika 1-qism. 5-sinf",
+      "sub": "(2020)",
+      "size": "[4.56 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/08sxg4zpdjf3k4c/Matematika%201-qism.%205-sinf%20%282020%2C%20B.Xaydarov%29.pdf?dl=0"
+    },
+    {
+      "title": "Matematika 2-qism. 5-sinf",
+      "sub": "(2020)",
+      "size": "[3.45 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/6t3e4nad3zo35s5/Matematika%202-qism.%205-sinf%20%282020%2C%20B.Xaydarov%29.pdf?dl=0"
+    },
+    {
+      "title": "Musiqa. 5-sinf",
+      "sub": "(2020)",
+      "size": "[4.82 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/72twggoakfdlb5a/Musiqa.%205-sinf%20%282020%2C%20A.Mansurov%2C%20D.Karimova%29.pdf?dl=0"
+    },
+    {
+      "title": "Nemis tili. 5-sinf",
+      "sub": "(2017)",
+      "size": "[8.21 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/c3m4mckupr8w2fb/Nemis%20tili.%205-sinf%20%282017%2C%20Z.Kiyamova%2C%20M.Kiyamova%29.pdf?dl=0"
+    },
+    {
+      "title": "Ona tili. 5-sinf",
+      "sub": "(2020)",
+      "size": "[5.87 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/90pj4ltdn42q6m6/Ona%20tili.%205-sinf%20%282020%2C%20N.Mahmudov%2C%20A.Sobirov%29.pdf?dl=0"
+    },
+    {
+      "title": "Ona tili metodika. 5-sinf",
+      "sub": "(2020)",
+      "size": "[1.11 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/brg290yblo5d67p/Ona%20tili%20metodika.%205-sinf%20%282020%29.pdf?dl=0"
+    },
+    {
+      "title": "Qaraqalpaq tili. 5-klass",
+      "sub": "(2019)",
+      "size": "[0.8 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/fjby8fce1cu0flp/Qaraqalpaq%20tili.%205-klass%20%282019%29.pdf?dl=0"
+    },
+    {
+      "title": "Rus tili. 5-sinf",
+      "sub": "(2022)",
+      "size": "[4.17 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/1yh8txcjvl5lzu9/Rus%20tili.%205-sinf%20%282022%2C%20I.Zulxumor%29.pdf?dl=0"
+    },
+    {
+      "title": "Tarbiya. 5-sinf",
+      "sub": "(2020)",
+      "size": "[12.6 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/6k637esqjrepuo0/Tarbiya.%205-sinf%20%282020%2C%20%20M.%20Quronov%29.pdf?dl=0"
+    },
+    {
+      "title": "Tarixdan hikoyalar. 5-sinf",
+      "sub": "(2020)",
+      "size": "[18.7 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/nuodkg8c10sftar/Tarixdan%20hikoyalar.%205-sinf%20%282020%29.pdf?dl=0"
+    },
+    {
+      "title": "Texnologiya metodik qo'llanma. 5-sinf",
+      "sub": "(2020)",
+      "size": "[5.08 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/75w774jym9emn12/Texnologiya%20metodik%20qo%27llanma.%205-sinf%20%282020%2C%20O%27.Tohirov%2C%20D.Mirahmedova%29.pdf?dl=0"
+    },
+    {
+      "title": "Texnologiya. 5-sinf",
+      "sub": "(2020)",
+      "size": "[7.29 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/i7sfdqr8g7mo43z/Texnologiya.%205-sinf%20%282020%2C%20O%27.Tohirov%2C%20D.Mirahmedova%29.pdf?dl=0"
+    }
+]

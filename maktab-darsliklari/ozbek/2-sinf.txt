@@ -1,0 +1,176 @@
+[
+    {
+      "title": "Fransuz tili. 2-sinf",
+      "sub": "(2021)",
+      "size": "[16 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/fransuz-tili.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Grade 2. Student's Book",
+      "sub": "(2021)",
+      "size": "[19.98 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/grade-2-sb.pdf"
+    },
+    {
+      "title": "Grade 2. Teacher's Book",
+      "sub": "(2021)",
+      "size": "[28.96 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/grade-2-tb.pdf"
+    },
+    {
+      "title": "Grade 2. Workbook",
+      "sub": "(2021)",
+      "size": "[9.02 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/grade-2-wb.pdf"
+    },
+    {
+      "title": "Ingliz tili. 2-sinf",
+      "sub": "(2018)",
+      "size": "[20.19 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/ingliz-tili.-2-sinf-2018.pdf"
+    },
+    {
+      "title": "Ingliz tili mashq daftari. 2-sinf",
+      "sub": "(2019)",
+      "size": "[8.06 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/ingliz-tili-mashq-daftari.-2-sinf-2019.pdf"
+    },
+    {
+      "title": "Jismoniy tarbiya. 2-sinf",
+      "sub": "(2018",
+      "size": "[2.55 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/jismoniy-tarbiya.-2-sinf-2018.pdf"
+    },
+    {
+      "title": "Matematika. 2-sinf",
+      "sub": "(2021)",
+      "size": "[47.43 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/matematika.-2-sinf-2021.pdf"
+    },
+    {
+    "title": "Matematika USAID. 2-sinf",
+    "sub": "(2022)",
+    "size": "[54.7 MB]",
+    "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/matematika-usaid.-2-sinf.pdf"
+    },
+    {
+      "title": "Matematika metodika USAID. 2-sinf",
+      "sub": "(2022)",
+      "size": "[57.5 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/matematika-metodika-usaid.-2-sinf.pdf"
+    },
+    {
+      "title": "Musiqa. 2-sinf",
+      "sub": "(2021)",
+      "size": "[6.76 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/musiqa.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Musiqa metodik qo'llanma. 2-sinf",
+      "sub": "(2021)",
+      "size": "[14.77 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/musiqa-metodik-qollanma.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Nemis tili. 2-sinf",
+      "sub": "(2021)",
+      "size": "[10.1 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/nemis-tili.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Ona tili va o'qish savodxonligi 1-qism. 2-sinf",
+      "sub": "(2021)",
+      "size": "[50.19 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-1-qism.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Ona tili va o'qish savodxonligi 2-qism. 2-sinf",
+      "sub": "(2021)",
+      "size": "[34.4 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-2-qism.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Ona tili va o'qish savodxonligi mashq daftari. 2-sinf",
+      "sub": "(2021)",
+      "size": "[0.2 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-mashq-daftari.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Ona tili va o'qish savodxonligi metodik qo'llanma. 2-sinf",
+      "sub": "(2021)",
+      "size": "[27.99 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-metodik-qollanma.-2-sinf-2021.pdf"
+    },
+    {
+    "title": "Ona tili va o'qish savodxonligi USAID. 2-sinf",
+    "sub": "(2022)",
+    "size": "[118.2 MB]",
+    "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-usaid.-2-sinf.pdf"
+    },
+    {
+      "title": "Ona tili va o'qish savodxonligi metodika USAID. 2-sinf",
+      "sub": "(2022)",
+      "size": "[117.3 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/ona-tili-va-oqish-savodxonligi-metodika-usaid.-2-sinf.pdf"
+    },
+    {
+      "title": "Rus tili. 2-sinf",
+      "sub": "(2021)",
+      "size": "[19.11 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/rus-tili.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Rus tili metodik qo'llanma. 2-sinf",
+      "sub": "(2021)",
+      "size": "[1.62 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/rus-tili-metodik-qollanma.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Tabiiy fanlar. 2-sinf",
+      "sub": "(2021)",
+      "size": "[18.66 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/tabiiy-fanlar.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Tabiiy fanlar mashq daftari. 2-sinf",
+      "sub": "(2021)",
+      "size": "[1.8 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/tabiiy-fanlar-mashq-daftari.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Tabiiy fanlar metodik qo'llanma. 2-sinf",
+      "sub": "(2021)",
+      "size": "[1.96 MB]",
+      "url": "hhttps://afioyggitelegmailcom.files.wordpress.com/2023/09/tabiiy-fanlar-metodik-qollanma.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Tarbiya. 2-sinf",
+      "sub": "(2020)",
+      "size": "[8.08 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/tarbiya.-2-sinf-2020.pdf"
+    },
+    {
+      "title": "Tasviriy san'at. 2-sinf",
+      "sub": "(2021)",
+      "size": "[15.66 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/tasviriy-sanat.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Tasviriy san'at metodik qo'llanma. 2-sinf",
+      "sub": "(2021)",
+      "size": "[9.42 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/tasviriy-sanat-metodik-qollanma.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Texnologiya. 2-sinf",
+      "sub": "(2021)",
+      "size": "[6.9 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/texnologiya.-2-sinf-2021.pdf"
+    },
+    {
+      "title": "Texnologiya metodik qo'llanma. 2-sinf",
+      "sub": "(2021)",
+      "size": "[5.36 MB]",
+      "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/texnologiya-metodik-qollanma.-2-sinf-2021.pdf"
+    }
+]

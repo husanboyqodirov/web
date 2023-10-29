@@ -1,0 +1,26 @@
+[
+  {
+     "title": "O'zbek tili 8-sinf",
+     "sub": "(2019)",
+     "size": "[15.44 MB]",
+     "url": "https://sehcamotelegmail.files.wordpress.com/2023/04/ozbek-tili-8-klass-2019.pdf"
+  },
+  {
+      "title": "Английский язык 8 класс",
+      "sub": "(2020)",
+      "size": "[4.61 MB]",
+      "url": "https://dl.dropboxusercontent.com/s/545t47rxlozv4u0/Ingliz%20tili.%208-sinf%20%282020%2C%20S.Xan%2C%20L.Kamalova%29.pdf?dl=0"
+  },
+  {
+     "title": "Алгебра 8 класс",
+     "sub": "(2019)",
+     "size": "[28.49 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d090d0bbd0b3d0b5d0b1d180d0b0-8-d0bad0bbd0b0d181d181-2019-1.pdf"
+  },
+  {
+     "title": "Информатика 8 класс",
+     "sub": "(2020)",
+     "size": "[46 MB]",
+     "url": "https://etxajhtelegmail.files.wordpress.com/2023/05/d098d0bdd184d0bed180d0bcd0b0d182d0b8d0bad0b0-8-d0bad0bbd0b0d181d181-2020.pdf"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+     "title": "O'zbek tili. 5-sinf",
+     "sub": "(2020)",
+     "size": "[1.22 MB]",
+     "url": "https://fhqwatelegmail.files.wordpress.com/2023/04/ozbek-tili.-4-sinf-2020-1.pdf"
+  },
+  {
+     "title": "Биология 5 класс",
+     "sub": "(2020)",
+     "size": "[2.45 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d091d0b8d0bed0bbd0bed0b3d0b8d18f-5-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Воспитание 5 класс",
+     "sub": "(2020)",
+     "size": "[16.57 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d092d0bed181d0bfd0b8d182d0b0d0bdd0b8d0b5-5-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "География 5 класс",
+     "sub": "(2020)",
+     "size": "[2.45 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d093d0b5d0bed0b3d180d0b0d184d0b8d18f-5-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Информатика 5 класс",
+     "sub": "(2020)",
+     "size": "[10.73 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d098d0bdd184d0bed180d0bcd0b0d182d0b8d0bad0b0-5-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Музыка 5 класс",
+     "sub": "(2020)",
+     "size": "[3 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d09cd183d0b7d18bd0bad0b0-5-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Рассказы по истории 5 класс",
+     "sub": "(2020)",
+     "size": "[2.84 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d0a0d0b0d181d181d0bad0b0d0b7d18b-d0bfd0be-d0b8d181d182d0bed180d0b8d0b8-5-d0bad0bbd0b0d181d181-2020.pdf"
+  },
+  {
+     "title": "Русский язык 5 класс",
+     "sub": "(2020)",
+     "size": "[5.61 MB]",
+     "url": "https://yehritelegmail.files.wordpress.com/2023/05/d0a0d183d181d181d0bad0b8d0b9-d18fd0b7d18bd0ba-5-d0bad0bbd0b0d181d181-2020.pdf"
+  }
+]
