@@ -63,7 +63,7 @@
       "title": "Fizika. 10-sinf",
       "sub": "(2017)",
       "size": "[1.73 MB]",
-      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/10/Fizika.%10-sinf%(2017).pdf"
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/10/Fizika.%2010-sinf%20(2017).pdf"
     },
     {
       "title": "Fransuz tili. 10-sinf",
@@ -111,7 +111,7 @@
       "title": "Informatika. 10-sinf",
       "sub": "(2017)",
       "size": "[14.64 MB]",
-      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/10/Informatika.%10-sinf%(2017).PDF"
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/10/Informatika.%2010-sinf%20(2017).PDF"
     },
     {
       "title": "Ingliz tili. 10-sinf",
