@@ -60,6 +60,12 @@
       "url": "https://xfetaphtelegmailcom.files.wordpress.com/2023/09/fizika.-10-sinf-2022.pdf"
     },
     {
+      "title": "Fizika. 10-sinf",
+      "sub": "(2017)",
+      "size": "[1.73 MB]",
+      "url": "https://xfetaphtelegmailcom.files.wordpress.com/2024/01/fizika.-10-sinf-2017.pdf"
+    },
+    {
       "title": "Fransuz tili. 10-sinf",
       "sub": "(2017)",
       "size": "[30 MB]",
@@ -100,6 +106,12 @@
       "sub": "(2021)",
       "size": "[16.4 MB]",
       "url": "https://xfetaphtelegmailcom.files.wordpress.com/2023/09/informatika.-10-sinf-2021.pdf"
+    },
+    {
+      "title": "Informatika. 10-sinf",
+      "sub": "(2017)",
+      "size": "[14.64 MB]",
+      "url": "https://xfetaphtelegmailcom.files.wordpress.com/2024/01/informatika.-10-sinf-2017.pdf"
     },
     {
       "title": "Ingliz tili. 10-sinf",

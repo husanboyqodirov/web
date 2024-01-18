@@ -24,6 +24,12 @@
       "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/biologiya.-7-sinf-2022.pdf"
     },
     {
+      "title": "Biologiya. 7-sinf",
+      "sub": "(2017)",
+      "size": "[5.18 MB]",
+      "url": "https://ibdfustelegmail.files.wordpress.com/2024/01/biologiya-7-sinf-2017.pdf"
+    },
+    {
       "title": "Fizika. 7-sinf",
       "sub": "(2022)",
       "size": "[52.2 MB]",
