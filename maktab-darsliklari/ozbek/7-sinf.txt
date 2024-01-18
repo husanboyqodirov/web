@@ -27,7 +27,7 @@
       "title": "Biologiya. 7-sinf",
       "sub": "(2017)",
       "size": "[5.18 MB]",
-      "url": "https://ibdfustelegmail.files.wordpress.com/2024/01/biologiya-7-sinf-2017.pdf"
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-7-8/7/Biologiya%207-sinf%20(2017).pdf"
     },
     {
       "title": "Fizika. 7-sinf",
