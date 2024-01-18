@@ -78,6 +78,12 @@
       "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/informatika-7-sinf-2023.pdf"
     },
     {
+      "title": "Informatika. 7-sinf",
+      "sub": "(2017)",
+      "size": "[2.32 MB]",
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-7-8/7/Informatika%207-sinf%202017.pdf"
+    },
+    {
       "title": "Ingliz tili. 7-sinf",
       "sub": "(2019)",
       "size": "[13 MB]",
