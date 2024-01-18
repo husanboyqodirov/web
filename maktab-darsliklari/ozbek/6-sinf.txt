@@ -132,6 +132,12 @@
       "url": "https://dl.dropboxusercontent.com/s/54d066z8tdf8xm8/Tarix.%206-sinf%20%282022%2C%20A.%20Sagdullayev%2C%20V.%20Kostetskiy%29.pdf?dl=0"
     },
     {
+      "title": "Tarix. 6-sinf",
+      "sub": "(2017)",
+      "size": "[7.9 MB]",
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-5-6/6/Tarix.%206-sinf%20(2017).pdf"
+    },
+    {
       "title": "Tasviriy san'at. 6-sinf",
       "sub": "(2022)",
       "size": "[3.2 MB]",
