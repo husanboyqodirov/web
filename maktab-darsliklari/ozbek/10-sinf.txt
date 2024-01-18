@@ -30,6 +30,12 @@
       "url": "https://xfetaphtelegmailcom.files.wordpress.com/2023/09/biologiya.-10-sinf-2022.pdf"
     },
     {
+      "title": "Biologiya. 10-sinf",
+      "sub": "(2017)",
+      "size": "[3.63 MB]",
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/10/Biologiya.%2010-sinf%20(2017).pdf"
+    },
+    {
       "title": "Chaqiruvga qadar boshlang'ich tayyorgarlik. 10-sinf",
       "sub": "(2022)",
       "size": "[16 MB]",
