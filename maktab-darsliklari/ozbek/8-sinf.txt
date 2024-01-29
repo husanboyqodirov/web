@@ -121,6 +121,12 @@
     },
     {
       "title": "O'zbekiston tarixi. 8-sinf",
+      "sub": "(2023)",
+      "size": "[6.79 MB]",
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-7-8/8/O‘zbekiston%20tarixi%208-sinf%202023.pdf"
+    },
+    {
+      "title": "O'zbekiston tarixi. 8-sinf",
       "sub": "(2019)",
       "size": "[28.44 MB]",
       "url": "https://ibdfustelegmail.files.wordpress.com/2023/09/ozbekiston-tarixi.-8-sinf-2019.pdf"
