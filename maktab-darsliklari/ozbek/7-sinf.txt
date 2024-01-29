@@ -105,7 +105,7 @@
       "title": "Jahon tarixi. 7-sinf",
       "sub": "(2017)",
       "size": "[3.8 MB]",
-      "url": "https://husanboyqodirov.github.io/web/Maktab-Darsliklari-Uzbek-7-8/7/jahon%20tarixi%207-sinf%202017.pdf"
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-7-8/7/jahon%20tarixi%207-sinf%202017.pdf"
     },
     {
       "title": "Kimyo. 7-sinf",
