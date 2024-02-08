@@ -196,5 +196,11 @@
      "sub": "(G'afur G'ulom)",
      "size": "[6.94 MB]",
      "url": "https://dl.dropboxusercontent.com/s/9naje9ospithxi3/Shum%20bola.pdf?dl=0"
+    },
+    {
+     "title": "Chinor (roman)",
+     "sub": "(Asqad Muxtor)",
+     "size": "[1.86 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/O'zbek-Badiiy-Adabiyoti/Asqad%20Muxtor. Chinor.pdf"
     }
 ]
