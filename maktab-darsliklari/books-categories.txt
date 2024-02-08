@@ -12,6 +12,10 @@
         "url": "https://husanboyqodirov.github.io/web/maktab-darsliklari/boshqa_kitoblar/hikmatlar.txt"
     },
     {
+        "title": "Iqtiboslar, Hikmatlar",
+        "url": "https://husanboyqodirov.github.io/web/maktab-darsliklari/boshqa_kitoblar/iqtiboslar-hikmatlar.txt"
+    },
+    {
         "title": "Jadidlar",
         "url": "https://husanboyqodirov.github.io/web/maktab-darsliklari/boshqa_kitoblar/jadidlar.txt"
     },

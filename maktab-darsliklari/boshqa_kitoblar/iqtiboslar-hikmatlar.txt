@@ -1,0 +1,56 @@
+[
+	{
+     "title": "Abu Ali Ibn Sino Hikmatlari",
+     "sub": "",
+     "size": "[0.1 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Abu%20Ali%20Ibn%20Sino%20Hikmatlari.pdf"
+  	},
+    {
+     "title": "Abu Ali Ibn Sino. Axloq, Ta’lim-Tarbiya Haqida",
+     "sub": "",
+     "size": "[0.1 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Abu%20Ali%20Ibn%20Sino.%20Axloq,%20Ta’lim-Tarbiya%20Haqida.pdf"
+    },
+    {
+     "title": "Amerika Hindularining Hikmatli So‘zlari",
+     "sub": "",
+     "size": "[0.08 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Amerika%20Hindularining%20Hikmatli So‘zlari.pdf"
+    },
+    {
+     "title": "Gyote Hikmatlari",
+     "sub": "",
+     "size": "[0.1 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Gyote%20Hikmatlari.pdf"
+    },
+    {
+     "title": "Imom G’azzoliy Nasihatlari",
+     "sub": "",
+     "size": "[0.09 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Imom%20G’azzoliy%20Nasihatlari.pdf"
+    },
+    {
+     "title": "Iqtiboslar",
+     "sub": "",
+     "size": "[0.1 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Iqtiboslar.pdf"
+    },
+    {
+     "title": "Jahon Xalqlari Maqollari",
+     "sub": "",
+     "size": "[0.09 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Jahon%20Xalqlari%20Maqollari.pdf"
+    },
+    {
+     "title": "Mavlono Jaloliddin Rumiy Hikmatlari",
+     "sub": "",
+     "size": "[0.08 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Mavlono%20Jaloliddin%20Rumiy Hikmatlari.pdf"
+    },
+    {
+     "title": "Mavlono Jaloliddin Rumiydan 55 hikmat",
+     "sub": "",
+     "size": "[0.1 MB]",
+     "url": "https://husanboyqodirov.github.io/Boshqa-Kitoblar/Iqtiboslar-Hikmatlar/Mavlono%20Jaloliddin%20Rumiydan%2055%20hikmat.pdf"
+    }
+]
