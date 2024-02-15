@@ -1,5 +1,11 @@
 [
     {
+     "title": "Maktab Darsliklari ilovasining yangi 1.5 versiyasi chiqarildi. Play Marketdan yangilab olishingizni so'raymiz. Agarda yangilab olgan bo'lsangiz bu xabar siz uchun emas.",
+     "sub": "",
+     "size": "",
+     "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/1-sinf-alifbe-2023.pdff"
+  },
+    {
       "title": "Adabiyot. 5-sinf",
       "sub": "(2020)",
       "size": "[5.06 MB]",
