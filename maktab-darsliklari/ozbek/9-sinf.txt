@@ -139,7 +139,7 @@
     },
     {
       "title": "Texnologiya. 9-sinf",
-      "sub": "(2029)",
+      "sub": "(2019)",
       "size": "[3.18 MB]",
       "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/9/Texnologiya.%209-sinf%20(2019).pdf"
     }
