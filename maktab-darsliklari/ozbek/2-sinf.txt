@@ -1,11 +1,5 @@
 [
     {
-     "title": "Maktab Darsliklari ilovasining yangi 1.5 versiyasi chiqarildi. Play Marketdan yangilab olishingizni so'raymiz. Agarda yangilab olgan bo'lsangiz bu xabar siz uchun emas.",
-     "sub": "",
-     "size": "",
-     "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/1-sinf-alifbe-2023.pdff"
-  },
-    {
       "title": "Fransuz tili. 2-sinf",
       "sub": "(2021)",
       "size": "[16 MB]",

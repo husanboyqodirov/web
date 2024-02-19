@@ -1,9 +1,5 @@
 [
     {
-        "title": "Maktab Darsliklari ilovasining yangi 1.5 versiyasi chiqarildi. Play Marketdan yangilab olishingizni so'raymiz. Agarda yangilab olgan bo'lsangiz bu xabar siz uchun emas.",
-        "url": "https://husanboyqodirov.github.io/web/maktab-darsliklari/boshqa_kitoblar/ozbek-badiiy-adabiyoti.txt"
-    },
-    {
         "title": "O'zbek badiiy adabiyoti",
         "url": "https://husanboyqodirov.github.io/web/maktab-darsliklari/boshqa_kitoblar/ozbek-badiiy-adabiyoti.txt"
     },

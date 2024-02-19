@@ -1,11 +1,5 @@
 [
     {
-     "title": "Maktab Darsliklari ilovasining yangi 1.5 versiyasi chiqarildi. Play Marketdan yangilab olishingizni so'raymiz. Agarda yangilab olgan bo'lsangiz bu xabar siz uchun emas.",
-     "sub": "",
-     "size": "",
-     "url": "https://afioyggitelegmailcom.files.wordpress.com/2023/09/1-sinf-alifbe-2023.pdff"
-  },
-    {
       "title": "Adabiyot. 9-sinf",
       "sub": "(2019)",
       "size": "[3.45 MB]",
@@ -139,7 +133,7 @@
     },
     {
       "title": "Texnologiya. 9-sinf",
-      "sub": "(2019)",
+      "sub": "(2029)",
       "size": "[3.18 MB]",
       "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/9/Texnologiya.%209-sinf%20(2019).pdf"
     }
