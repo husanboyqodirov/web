@@ -86,13 +86,13 @@
     {
       "title": "Jahon tarixi. 8-sinf",
       "sub": "(2024)",
-      "size": "[7 MB]",
+      "size": "[14.6 MB]",
       "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-7-8/8/Jahon%20tarixi.%208-sinf%20(2019).pdf"
     },
     {
       "title": "Jahon tarixi. 8-sinf",
       "sub": "(2019)",
-      "size": "[14.6 MB]",
+      "size": "[7 MB]",
       "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-7-8/8/Jahon%20tarixi.%208-sinf%20(2024).pdf"
     },
     {
