@@ -79,6 +79,12 @@
     },
     {
       "title": "Jahon tarixi. 9-sinf",
+      "sub": "(2024)",
+      "size": "[10.45 MB]",
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/9/Jahon%20tarixi.%209-sinf%20(2024).pdf"
+    },
+    {
+      "title": "Jahon tarixi. 9-sinf",
       "sub": "(2019)",
       "size": "[24.6 MB]",
       "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/9/Jahon%20tarixi.%209-sinf%20(2019).pdf"
