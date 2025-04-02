@@ -115,6 +115,12 @@
     },
     {
       "title": "O'zbekiston tarixi. 9-sinf ",
+      "sub": "(2024)",
+      "size": "[9.60 MB]",
+      "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/9/O'zbekiston%20tarixi.%209-sinf%20(2024).pdf"
+    },
+    {
+      "title": "O'zbekiston tarixi. 9-sinf ",
       "sub": "(2019)",
       "size": "[4.73 MB]",
       "url": "https://husanboyqodirov.github.io/Maktab-Darsliklari-Uzbek-9-10/9/O'zbekiston%20tarixi.%209-sinf%20(2019).pdf"
